@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://kaliludan.github.io</id>
     <title>Wildcard Studio</title>
-    <updated>2023-06-24T23:24:55.815Z</updated>
+    <updated>2026-06-01T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://kaliludan.github.io"/>
     <link rel="self" href="https://kaliludan.github.io/atom.xml"/>
@@ -10,6 +10,106 @@
     <logo>https://kaliludan.github.io/images/avatar.png</logo>
     <icon>https://kaliludan.github.io/favicon.ico</icon>
     <rights>All rights reserved 2023, Wildcard Studio</rights>
+    <entry>
+        <title type="html"><![CDATA[Chinese Internet Humor in Translation | 中文网络幽默的英译实验]]></title>
+        <id>https://kaliludan.github.io/post/chinese-internet-humor-in-translation/</id>
+        <link href="https://kaliludan.github.io/post/chinese-internet-humor-in-translation/">
+        </link>
+        <updated>2026-06-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>A bilingual language-analysis piece on translating Chinese internet nicknames, humor, register, and cultural imagery into natural English.</p>]]></summary>
+        <content type="html"><![CDATA[
+<p>Chinese internet humor is hard to translate because it rarely lives in dictionary meaning alone. It sits in rhythm, insult level, cuteness, absurdity, and the shared cultural habit of making a phrase sound more serious than the thing deserves.</p>
+<p>One small example is the way Chinese social media gives seals ridiculous nicknames: 冲不走的大便, 上勾拳免疫者, 生锈海茄子, 陆地咕蛹者, 流体花岗岩. A literal translation can be funny, but only if the English version keeps the same mismatch between image and tone.</p>
+<h2>Translation is not only meaning transfer</h2>
+<p>When I translate this kind of phrase, I am not only asking “what does it mean?” I am asking four smaller questions:</p>
+<ul>
+<li>What image does the Chinese phrase make the reader see?</li>
+<li>Is the tone cute, cruel, childish, mock-academic, or deadpan?</li>
+<li>Should the English sound like slang, a scientific label, a menu item, or a fantasy title?</li>
+<li>Where is the joke: in the image, the rhythm, the register, or the cultural reference?</li>
+</ul>
+<h2>A few translation choices</h2>
+<p>冲不走的大便 could become <em>The Unstoppable Floater</em>. The phrase keeps the “will not go away” logic, but uses an English noun that already carries comic bathroom imagery.</p>
+<p>上勾拳免疫者 becomes <em>Immune to Uppercuts</em>. This works because <em>immune to</em> sounds slightly medical and serious, while <em>uppercut</em> belongs to boxing. The humor comes from a tiny animal being described as if it had a combat stat sheet.</p>
+<p>流体花岗岩 becomes <em>Liquid Granite</em>. This is an oxymoron. The Chinese phrase is funny because it describes something soft and heavy with the language of geology. English can preserve that same contradiction directly.</p>
+<h2>Why this matters for AI language work</h2>
+<p>Good multilingual work depends on this kind of judgment. A system can match words and still miss tone. It can produce a correct translation and still sound too formal, too flat, or culturally blind.</p>
+<p>For Chinese-English evaluation, I pay attention to register, implied emotion, rhythm, and whether the target sentence recreates the function of the original. That is the difference between translating text and understanding language.</p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What “Game” Reveals About Translation | 用 game 理解“江湖”]]></title>
+        <id>https://kaliludan.github.io/post/what-game-reveals-about-translation/</id>
+        <link href="https://kaliludan.github.io/post/what-game-reveals-about-translation/">
+        </link>
+        <updated>2026-06-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>A cross-cultural essay on why some words are better understood as social systems than as simple dictionary entries.</p>]]></summary>
+        <content type="html"><![CDATA[
+<p>Some words do not translate cleanly because they are not just words. They are compressed social worlds.</p>
+<p>“江湖” is one of those words. It can mean the martial world, the world outside official institutions, a network of favors and obligations, or a way of surviving inside informal rules. In English, one surprisingly useful word for approaching it is <em>game</em>.</p>
+<h2>Game is more than play</h2>
+<p>In modern English, <em>game</em> can mean a contest, a rule system, a strategy, a field of social competition, or the hidden logic behind a situation. People say “learn the game,” “play the game,” “the game is rigged,” or “he has no game.” None of these is only about entertainment.</p>
+<p>That is why <em>game</em> can help explain “江湖.” Both words point to a world where people act inside rules that are not always written down.</p>
+<h2>Translation as social mapping</h2>
+<p>A literal translation of “江湖” often loses the social texture. “Rivers and lakes” is poetic but opaque. “Underworld” is too criminal. “Martial world” works in wuxia contexts but misses modern uses.</p>
+<p>Instead of asking for one perfect equivalent, I prefer mapping the function of the word in context. If “江湖” means informal power relations, <em>the game</em> may be closer. If it means a romantic wandering world, another choice is needed.</p>
+<h2>Why this matters</h2>
+<p>Multilingual evaluation requires knowing when a word carries culture, not just information. A strong translation should preserve the relationship between speaker, listener, tone, and social world.</p>
+<p>This is also why AI language systems need human judgment. Words like “江湖” are not solved by vocabulary matching. They require cultural reasoning.</p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Communication Accommodation Theory | 外国人在“迁就”你吗？]]></title>
+        <id>https://kaliludan.github.io/post/communication-accommodation-theory/</id>
+        <link href="https://kaliludan.github.io/post/communication-accommodation-theory/">
+        </link>
+        <updated>2026-06-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>A language-learning essay on how speakers adjust speed, accent, vocabulary, and tone to fit the listener.</p>]]></summary>
+        <content type="html"><![CDATA[
+<p>When people speak across languages, they rarely speak in a neutral way. They adjust.</p>
+<p>A native English speaker may slow down, avoid idioms, choose simpler words, pronounce more clearly, or repeat key information when speaking with a non-native listener. This is not necessarily condescension. In linguistics, it can be understood through <strong>Communication Accommodation Theory</strong>.</p>
+<h2>What accommodation looks like</h2>
+<p>Accommodation happens when speakers change their speech to reduce social or linguistic distance. In real conversations, this can include:</p>
+<ul>
+<li>slower pacing</li>
+<li>clearer articulation</li>
+<li>simpler vocabulary</li>
+<li>less slang</li>
+<li>more explicit transitions</li>
+<li>repeating or rephrasing difficult points</li>
+</ul>
+<p>These changes are not only about grammar. They are about listener design: the speaker is estimating what the other person can process in real time.</p>
+<h2>Why learners often misunderstand it</h2>
+<p>Language learners sometimes think, “My listening is good because I understand foreigners when they talk to me.” But that may be a supported environment. The other person may be adjusting their speech.</p>
+<p>The harder test is unscripted speech between native speakers: fast turn-taking, reduced sounds, jokes, incomplete sentences, and cultural references. That is where listening becomes less about vocabulary and more about processing speed and context prediction.</p>
+<h2>Relevance to audio and AI</h2>
+<p>For speech evaluation, accommodation matters because the same sentence can sound natural or unnatural depending on the listener, setting, and purpose. Clear speech, casual speech, classroom speech, customer-service speech, and peer-to-peer speech follow different norms.</p>
+<p>When I evaluate spoken language, I listen for more than words: speed, stress, tone, hesitation, accent, listener awareness, and whether the delivery fits the communicative situation.</p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Udacity Course Localization | Udacity 前端课程中文本地化]]></title>
+        <id>https://kaliludan.github.io/post/udacity-course-localization/</id>
+        <link href="https://kaliludan.github.io/post/udacity-course-localization/">
+        </link>
+        <updated>2026-06-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>A short project note on participating in the Chinese localization of a Udacity web development course in 2017.</p>]]></summary>
+        <content type="html"><![CDATA[
+<p>In 2017, I participated in the Chinese localization of a Udacity web development course. The project is archived here: <a href="https://github.com/kaliludan/cn-frontend-development-basic" target="_blank" rel="noopener">github.com/kaliludan/cn-frontend-development-basic</a>.</p>
+<p>This work was a useful early example of what technical localization requires. It is not enough to translate terms word by word. A localized course has to preserve instructional clarity, technical accuracy, learner motivation, and the pacing of the original material.</p>
+<h2>What technical localization requires</h2>
+<p>Front-end development courses contain a mix of code, interface language, conceptual explanation, and task instructions. Each type of text has a different translation constraint.</p>
+<ul>
+<li>Code terms need consistency.</li>
+<li>Instructions need to be short and actionable.</li>
+<li>Explanations need to sound natural in Chinese without losing technical precision.</li>
+<li>Examples need to make sense to learners who may not share the same cultural or educational background as the original audience.</li>
+</ul>
+<h2>Why this project still matters</h2>
+<p>This localization experience connects directly to my later work in digital content, language learning, and multilingual communication. It trained me to look at language as a user experience problem: if the wording is technically correct but hard to follow, the translation has failed.</p>
+<p>For AI language work, this same principle applies. High-quality multilingual data should be accurate, natural, consistent, and useful for the person or model that needs to learn from it.</p>
+]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Documentary photography album - Bangkok Slums | 纪实摄影集 - 曼谷贫民窟]]></title>
         <id>https://kaliludan.github.io/post/documentary-photography-album-bangkok-slums-ji-shi-she-ying-ji-man-gu-pin-min-ku/</id>
