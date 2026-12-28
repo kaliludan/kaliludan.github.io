@@ -63,3 +63,17 @@
   }
   document.querySelectorAll('.prose.technical pre').forEach(makePanel);
 })();
+
+(() => {
+ const deck=document.querySelector('.home-editorial .cards[data-mixed]');
+ if(!deck)return;
+ const filters=[...document.querySelectorAll('[data-filter]')];
+ for(const button of filters)button.addEventListener('click',()=>{
+  deck.classList.toggle('feature-layout',button.dataset.filter==='all');
+ });
+ for(const link of document.querySelectorAll('[data-jump-filter]')){
+  link.addEventListener('click',()=>{
+   filters.find(b=>b.dataset.filter===link.dataset.jumpFilter)?.click();
+  });
+ }
+})();
