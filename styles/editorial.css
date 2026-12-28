@@ -10,3 +10,8 @@
 
 /* Responsive refinement after desktop and phone previews. */
 @media(max-width:600px){.nav{flex-wrap:wrap;gap:0 15px;overflow:visible;white-space:normal;font-size:12px}.nav a{padding:8px 0}.hero{padding:29px 0 24px;gap:20px}.hero h1{font-size:42px;margin:13px 0 15px}.hero h1 span{font-size:25px;margin-top:12px}.hero-note .count{margin-top:12px}.section-head{gap:9px}.section-head h2{font-size:28px}.section-head p{white-space:normal;text-align:right;max-width:90px}.prose iframe{max-width:100%}.prose{max-width:100%}}
+
+/* Bilingual linguistics collection */
+.reading-switch{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}.reading-switch a{display:inline-block;border:1px solid var(--line);padding:9px 14px;border-radius:4px;text-decoration:none;font-size:14px;background:#fff}.reading-switch a:hover{border-color:var(--accent)}.language-version+.language-version,.references{border-top:1px solid var(--line);padding-top:24px;margin-top:44px}.prose .language-heading{font-size:28px;color:var(--accent);margin:0 0 20px}.bilingual .language-version h3{margin:1.65em 0 .6em}.bilingual .references li{font-size:15px}.bilingual section[lang=en]{line-height:1.8}
+
+.cover:has(img[src*="/linguistics-"]) .cover-label{display:none}.article>.cover:has(img[src*="/linguistics-"]){max-width:740px;margin-left:auto;margin-right:auto}
