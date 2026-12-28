@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://kaliludan.github.io</id>
     <title>Wildcard Studio</title>
@@ -10,147 +10,87 @@
     <logo>https://kaliludan.github.io/images/avatar.png</logo>
     <icon>https://kaliludan.github.io/favicon.ico</icon>
     <rights>All rights reserved 2023, Wildcard Studio</rights>
-    <entry>
-        <title type="html"><![CDATA[Chinese Internet Humor in Translation | 中文网络幽默的英译实验]]></title>
-        <id>https://kaliludan.github.io/post/chinese-internet-humor-in-translation/</id>
-        <link href="https://kaliludan.github.io/post/chinese-internet-humor-in-translation/">
-        </link>
-        <updated>2026-06-01T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>A bilingual language-analysis piece on translating Chinese internet nicknames, humor, register, and cultural imagery into natural English.</p>]]></summary>
-        <content type="html"><![CDATA[
-<p>Chinese internet humor is hard to translate because it rarely lives in dictionary meaning alone. It sits in rhythm, insult level, cuteness, absurdity, and the shared cultural habit of making a phrase sound more serious than the thing deserves.</p>
-<p>One small example is the way Chinese social media gives seals ridiculous nicknames: 冲不走的大便, 上勾拳免疫者, 生锈海茄子, 陆地咕蛹者, 流体花岗岩. A literal translation can be funny, but only if the English version keeps the same mismatch between image and tone.</p>
-<h2>Translation is not only meaning transfer</h2>
-<p>When I translate this kind of phrase, I am not only asking “what does it mean?” I am asking four smaller questions:</p>
-<ul>
-<li>What image does the Chinese phrase make the reader see?</li>
-<li>Is the tone cute, cruel, childish, mock-academic, or deadpan?</li>
-<li>Should the English sound like slang, a scientific label, a menu item, or a fantasy title?</li>
-<li>Where is the joke: in the image, the rhythm, the register, or the cultural reference?</li>
-</ul>
-<h2>A few translation choices</h2>
-<p>冲不走的大便 could become <em>The Unstoppable Floater</em>. The phrase keeps the “will not go away” logic, but uses an English noun that already carries comic bathroom imagery.</p>
-<p>上勾拳免疫者 becomes <em>Immune to Uppercuts</em>. This works because <em>immune to</em> sounds slightly medical and serious, while <em>uppercut</em> belongs to boxing. The humor comes from a tiny animal being described as if it had a combat stat sheet.</p>
-<p>流体花岗岩 becomes <em>Liquid Granite</em>. This is an oxymoron. The Chinese phrase is funny because it describes something soft and heavy with the language of geology. English can preserve that same contradiction directly.</p>
-<h2>Why this matters for AI language work</h2>
-<p>Good multilingual work depends on this kind of judgment. A system can match words and still miss tone. It can produce a correct translation and still sound too formal, too flat, or culturally blind.</p>
-<p>For Chinese-English evaluation, I pay attention to register, implied emotion, rhythm, and whether the target sentence recreates the function of the original. That is the difference between translating text and understanding language.</p>
-]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What “Game” Reveals About Translation | 用 game 理解“江湖”]]></title>
-        <id>https://kaliludan.github.io/post/what-game-reveals-about-translation/</id>
-        <link href="https://kaliludan.github.io/post/what-game-reveals-about-translation/">
-        </link>
-        <updated>2026-06-01T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>A cross-cultural essay on why some words are better understood as social systems than as simple dictionary entries.</p>]]></summary>
-        <content type="html"><![CDATA[
-<p>Some words do not translate cleanly because they are not just words. They are compressed social worlds.</p>
-<p>“江湖” is one of those words. It can mean the martial world, the world outside official institutions, a network of favors and obligations, or a way of surviving inside informal rules. In English, one surprisingly useful word for approaching it is <em>game</em>.</p>
-<h2>Game is more than play</h2>
-<p>In modern English, <em>game</em> can mean a contest, a rule system, a strategy, a field of social competition, or the hidden logic behind a situation. People say “learn the game,” “play the game,” “the game is rigged,” or “he has no game.” None of these is only about entertainment.</p>
-<p>That is why <em>game</em> can help explain “江湖.” Both words point to a world where people act inside rules that are not always written down.</p>
-<h2>Translation as social mapping</h2>
-<p>A literal translation of “江湖” often loses the social texture. “Rivers and lakes” is poetic but opaque. “Underworld” is too criminal. “Martial world” works in wuxia contexts but misses modern uses.</p>
-<p>Instead of asking for one perfect equivalent, I prefer mapping the function of the word in context. If “江湖” means informal power relations, <em>the game</em> may be closer. If it means a romantic wandering world, another choice is needed.</p>
-<h2>Why this matters</h2>
-<p>Multilingual evaluation requires knowing when a word carries culture, not just information. A strong translation should preserve the relationship between speaker, listener, tone, and social world.</p>
-<p>This is also why AI language systems need human judgment. Words like “江湖” are not solved by vocabulary matching. They require cultural reasoning.</p>
-]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Communication Accommodation Theory | 外国人在“迁就”你吗？]]></title>
-        <id>https://kaliludan.github.io/post/communication-accommodation-theory/</id>
-        <link href="https://kaliludan.github.io/post/communication-accommodation-theory/">
-        </link>
-        <updated>2026-06-01T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>A language-learning essay on how speakers adjust speed, accent, vocabulary, and tone to fit the listener.</p>]]></summary>
-        <content type="html"><![CDATA[
-<p>When people speak across languages, they rarely speak in a neutral way. They adjust.</p>
-<p>A native English speaker may slow down, avoid idioms, choose simpler words, pronounce more clearly, or repeat key information when speaking with a non-native listener. This is not necessarily condescension. In linguistics, it can be understood through <strong>Communication Accommodation Theory</strong>.</p>
-<h2>What accommodation looks like</h2>
-<p>Accommodation happens when speakers change their speech to reduce social or linguistic distance. In real conversations, this can include:</p>
-<ul>
-<li>slower pacing</li>
-<li>clearer articulation</li>
-<li>simpler vocabulary</li>
-<li>less slang</li>
-<li>more explicit transitions</li>
-<li>repeating or rephrasing difficult points</li>
-</ul>
-<p>These changes are not only about grammar. They are about listener design: the speaker is estimating what the other person can process in real time.</p>
-<h2>Why learners often misunderstand it</h2>
-<p>Language learners sometimes think, “My listening is good because I understand foreigners when they talk to me.” But that may be a supported environment. The other person may be adjusting their speech.</p>
-<p>The harder test is unscripted speech between native speakers: fast turn-taking, reduced sounds, jokes, incomplete sentences, and cultural references. That is where listening becomes less about vocabulary and more about processing speed and context prediction.</p>
-<h2>Relevance to audio and AI</h2>
-<p>For speech evaluation, accommodation matters because the same sentence can sound natural or unnatural depending on the listener, setting, and purpose. Clear speech, casual speech, classroom speech, customer-service speech, and peer-to-peer speech follow different norms.</p>
-<p>When I evaluate spoken language, I listen for more than words: speed, stress, tone, hesitation, accent, listener awareness, and whether the delivery fits the communicative situation.</p>
-]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Udacity Course Localization | Udacity 前端课程中文本地化]]></title>
-        <id>https://kaliludan.github.io/post/udacity-course-localization/</id>
-        <link href="https://kaliludan.github.io/post/udacity-course-localization/">
-        </link>
-        <updated>2026-06-01T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>A short project note on participating in the Chinese localization of a Udacity web development course in 2017.</p>]]></summary>
-        <content type="html"><![CDATA[
-<p>In 2017, I participated in the Chinese localization of a Udacity web development course. The project is archived here: <a href="https://github.com/kaliludan/cn-frontend-development-basic" target="_blank" rel="noopener">github.com/kaliludan/cn-frontend-development-basic</a>.</p>
-<p>This work was a useful early example of what technical localization requires. It is not enough to translate terms word by word. A localized course has to preserve instructional clarity, technical accuracy, learner motivation, and the pacing of the original material.</p>
-<h2>What technical localization requires</h2>
-<p>Front-end development courses contain a mix of code, interface language, conceptual explanation, and task instructions. Each type of text has a different translation constraint.</p>
-<ul>
-<li>Code terms need consistency.</li>
-<li>Instructions need to be short and actionable.</li>
-<li>Explanations need to sound natural in Chinese without losing technical precision.</li>
-<li>Examples need to make sense to learners who may not share the same cultural or educational background as the original audience.</li>
-</ul>
-<h2>Why this project still matters</h2>
-<p>This localization experience connects directly to my later work in digital content, language learning, and multilingual communication. It trained me to look at language as a user experience problem: if the wording is technically correct but hard to follow, the translation has failed.</p>
-<p>For AI language work, this same principle applies. High-quality multilingual data should be accurate, natural, consistent, and useful for the person or model that needs to learn from it.</p>
-]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Documentary photography album - Bangkok Slums | 纪实摄影集 - 曼谷贫民窟]]></title>
-        <id>https://kaliludan.github.io/post/documentary-photography-album-bangkok-slums-ji-shi-she-ying-ji-man-gu-pin-min-ku/</id>
-        <link href="https://kaliludan.github.io/post/documentary-photography-album-bangkok-slums-ji-shi-she-ying-ji-man-gu-pin-min-ku/">
-        </link>
-        <updated>2021-11-05T04:15:10.000Z</updated>
-        <summary type="html"><![CDATA[<p>曼谷贫民窟这个摄影集是我作为本科毕业作品的一个项目。疫情来临之前我本想把泰国贫富差距这个话题用一部纪录片的方式记录下来，但是后来出于对于摄影团队的安全考虑，这个话题我最终采用了摄影+多媒体的方式呈现。<br>
-The photo collection &quot;Slums of Bangkok&quot; is a project for my undergraduate graduation thesis. Before the pandemic arrived, I initially planned to document the wealth gap in Thailand through a documentary, but later, for the safety of the photography team, I decided to present this topic through a combination of photography and multimedia.</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>曼谷贫民窟这个摄影集是我作为本科毕业作品的一个项目。疫情来临之前我本想把泰国贫富差距这个话题用一部纪录片的方式记录下来，但是后来出于对于摄影团队的安全考虑，这个话题我最终采用了摄影+多媒体的方式呈现。<br>
-The photo collection &quot;Slums of Bangkok&quot; is a project for my undergraduate graduation thesis. Before the pandemic arrived, I initially planned to document the wealth gap in Thailand through a documentary, but later, for the safety of the photography team, I decided to present this topic through a combination of photography and multimedia.</p>
-<!-- more -->
-<p>我想在这部作品中展示的东西有很多，包括家，贫富差距，人与城市。尤瓦尔·赫拉利在他的《人类简史》极力证明，人类曾在采集时代过着无忧无虑的富裕生活，而正是农业革命把人类逼上了一条需要时刻前进奋斗的道路。驯化动物，种植小麦，这些一刻也停不下来的工作带来了人口爆炸和过剩的粮食。也正是农业革命，让家的概念走进了人类的生活。我们需要仓库去储藏粮食，圈去养羊，还有离地比较近的炕头。<br>
-There are many things I want to showcase in this work, including home, wealth disparity, and the relationship between people and cities. Yuval Harari strongly argued in his &quot;Sapiens: A Brief History of Humankind&quot; that humans once lived a carefree and prosperous life in the gathering era. It was the agricultural revolution that forced humans onto a path that required constant advancement and struggle. Domesticating animals, growing wheat, these ceaseless tasks led to population explosion and surplus food. It was also the agricultural revolution that brought the concept of &quot;home&quot; into human life. We needed warehouses to store food, pens to raise sheep, and beds that were closer to the ground.</p>
-<figure data-type="image" tabindex="1"><img src="https://kaliludan.github.io/post-images/1687648725081.jpg" alt="" loading="lazy"></figure>
-<p>从个人的经历出发，我从小就四海为家，居无定所。在辗转腾挪之中我对家这个词的概念很模糊，但是我深切的感受到，搬家是非常不容易的。不过，仍然有的人一路打拼，孤注一掷落户到北京郊区；也有的人选择逃离北上广，来到偏远东北的鹤岗定居。他们有的是为了更好的资源，有的人则是逃离着压力。<br>
-From my personal experience, I have been a nomad since childhood, without a permanent home. In my continual moving, the concept of &quot;home&quot; is blurry to me. However, I deeply feel that moving is not easy. Still, some people strive hard and stake everything on settling in the suburbs of Beijing; some people choose to escape from Beijing, Shanghai, and Guangzhou, and settle in Hegang, a remote city in the northeast. Some are seeking better resources, and some are escaping from stress.</p>
-<figure data-type="image" tabindex="2"><img src="https://kaliludan.github.io/post-images/1687648740847.jpg" alt="" loading="lazy"></figure>
-<p>在资源分配不平衡的城乡之间，城市的居所被赋予的意义似乎比仓库和炕头更多了。一间地理位置优越的房子意味着身份，收入，地位，教育和医疗资源。像曼谷这样GDP能占到全国40%的城市，许多泰国人不惜拖家带口逃离老家非法定居在这里，渴望着机会和金钱。我们就这样在城市化日新月异的进程中被异化着。摄影家 Sam Gregg 称这群人有着霓虹之梦（ Neon Dream ）。我也被他的这部摄影集启发，开始深入了解泰国贫民窟居民这一群体。<br>
-In the imbalance between urban and rural resource allocation, the meaning assigned to urban dwellings seems to be more than that of warehouses and kang beds. A well-located house implies identity, income, status, educational, and medical resources. In cities like Bangkok, which accounts for 40% of the country's GDP, many Thais risk leaving their hometowns to settle here illegally, yearning for opportunities and money. Thus, we are being alienated in the process of urbanization that is changing day by day. Photographer Sam Gregg calls these people the &quot;Neon Dream&quot;. I was inspired by his photo collection and began to delve into understanding this group of residents in the slums of Thailand.</p>
-<figure data-type="image" tabindex="3"><img src="https://kaliludan.github.io/post-images/1687648756912.jpg" alt="" loading="lazy"></figure>
-]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Webcrawler based on BS | BS 下的简单网络素材爬虫]]></title>
-        <id>https://kaliludan.github.io/post/pa-chong-shou-ji-tai-yu-xue-xi-su-cai/</id>
-        <link href="https://kaliludan.github.io/post/pa-chong-shou-ji-tai-yu-xue-xi-su-cai/">
-        </link>
-        <updated>2021-10-12T22:07:03.000Z</updated>
-        <summary type="html"><![CDATA[<p>Python中有大量的爬虫框架来实现网络内容爬取，但是实现一些静态的内容爬虫往往只需要一些简单的库。我最近有一个需求是爬取一个语言网站的专栏。网上泰语的学习资料非常少，而这个网站的‘每日泰语词汇’栏目我尤其喜欢。但是在手机上用微信公众号一页一页翻很麻烦，又不能汇总，所以我希望能一次性抓取下这个栏目的网页版的每个文章标题和链接，然后放进一个表格中。</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>Python中有大量的爬虫框架来实现网络内容爬取，但是实现一些静态的内容爬虫往往只需要一些简单的库。我最近有一个需求是爬取一个语言网站的专栏。网上泰语的学习资料非常少，而这个网站的‘每日泰语词汇’栏目我尤其喜欢。但是在手机上用微信公众号一页一页翻很麻烦，又不能汇总，所以我希望能一次性抓取下这个栏目的网页版的每个文章标题和链接，然后放进一个表格中。</p>
-<!-- more -->
-<p><strong>New Update</strong></p>
-<p>在一段时间后，对爬虫进行了一次迭代。主要针对之前的两个问题</p>
-<ol>
-<li>没有采用面向对象式编程，代码复用性差，结构混乱。</li>
-<li>只解析了链接，没有直接对链接内容进行直接分析。</li>
-</ol>
-<p>这次迭代通过三个函数分别从专业页到内容页进行了文本的存储和解析，并把最终的结果按照文章的标题存储为html文件等待进一步处理。</p>
-<pre><code class="language-python">import requests
+    <entry><title>中文网络幽默的英译实验 | Chinese Internet Humor in Translation</title><id>https://kaliludan.github.io/post/chinese-internet-humor-in-translation/</id><link href="https://kaliludan.github.io/post/chinese-internet-humor-in-translation/"/><updated>2026-06-01T00:00:00.000Z</updated><summary type="html">&lt;p&gt;以网络上的海豹昵称为例，探索怎样在英译中保留荒诞感、语气与文化意象。&lt;br&gt;An experiment in translating absurd seal nicknames while preserving humor, register and cultural imagery.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Chinese internet humor is hard to translate because it rarely lives in dictionary meaning alone. It sits in rhythm, insult level, cuteness, absurdity, and the shared cultural habit of making a phrase sound more serious than the thing deserves.&lt;/p&gt;
+&lt;p&gt;One small example is the way Chinese social media gives seals ridiculous nicknames: 冲不走的大便, 上勾拳免疫者, 生锈海茄子, 陆地咕蛹者, 流体花岗岩. A literal translation can be funny, but only if the English version keeps the same mismatch between image and tone.&lt;/p&gt;
+&lt;h2 id="section-1"&gt;翻译不仅是意义转换 / Translation is not only meaning transfer&lt;/h2&gt;
+&lt;p&gt;When I translate this kind of phrase, I am not only asking “what does it mean?” I am asking four smaller questions:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;What image does the Chinese phrase make the reader see?&lt;/li&gt;
+&lt;li&gt;Is the tone cute, cruel, childish, mock-academic, or deadpan?&lt;/li&gt;
+&lt;li&gt;Should the English sound like slang, a scientific label, a menu item, or a fantasy title?&lt;/li&gt;
+&lt;li&gt;Where is the joke: in the image, the rhythm, the register, or the cultural reference?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="section-2"&gt;几种翻译选择 / A few translation choices&lt;/h2&gt;
+&lt;p&gt;冲不走的大便 could become &lt;em&gt;The Unstoppable Floater&lt;/em&gt;. The phrase keeps the “will not go away” logic, but uses an English noun that already carries comic bathroom imagery.&lt;/p&gt;
+&lt;p&gt;上勾拳免疫者 becomes &lt;em&gt;Immune to Uppercuts&lt;/em&gt;. This works because &lt;em&gt;immune to&lt;/em&gt; sounds slightly medical and serious, while &lt;em&gt;uppercut&lt;/em&gt; belongs to boxing. The humor comes from a tiny animal being described as if it had a combat stat sheet.&lt;/p&gt;
+&lt;p&gt;流体花岗岩 becomes &lt;em&gt;Liquid Granite&lt;/em&gt;. This is an oxymoron. The Chinese phrase is funny because it describes something soft and heavy with the language of geology. English can preserve that same contradiction directly.&lt;/p&gt;
+&lt;h2 id="section-3"&gt;对 AI 语言工作的启示 / Why this matters for AI language work&lt;/h2&gt;
+&lt;p&gt;Good multilingual work depends on this kind of judgment. A system can match words and still miss tone. It can produce a correct translation and still sound too formal, too flat, or culturally blind.&lt;/p&gt;
+&lt;p&gt;For Chinese-English evaluation, I pay attention to register, implied emotion, rhythm, and whether the target sentence recreates the function of the original. That is the difference between translating text and understanding language.&lt;/p&gt;
+
+                </content></entry><entry><title>用 game 理解“江湖” | What “Game” Reveals About Translation</title><id>https://kaliludan.github.io/post/what-game-reveals-about-translation/</id><link href="https://kaliludan.github.io/post/what-game-reveals-about-translation/"/><updated>2026-06-01T00:00:00.000Z</updated><summary type="html">&lt;p&gt;从 game 的规则、竞争与人际关系出发，理解“江湖”为什么不能只靠字典释义翻译。&lt;br&gt;A cross-cultural essay on translating the unwritten rules and social worlds compressed into words.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Some words do not translate cleanly because they are not just words. They are compressed social worlds.&lt;/p&gt;
+&lt;p&gt;“江湖” is one of those words. It can mean the martial world, the world outside official institutions, a network of favors and obligations, or a way of surviving inside informal rules. In English, one surprisingly useful word for approaching it is &lt;em&gt;game&lt;/em&gt;.&lt;/p&gt;
+&lt;h2 id="section-1"&gt;Game 不只是游戏 / Game is more than play&lt;/h2&gt;
+&lt;p&gt;In modern English, &lt;em&gt;game&lt;/em&gt; can mean a contest, a rule system, a strategy, a field of social competition, or the hidden logic behind a situation. People say “learn the game,” “play the game,” “the game is rigged,” or “he has no game.” None of these is only about entertainment.&lt;/p&gt;
+&lt;p&gt;That is why &lt;em&gt;game&lt;/em&gt; can help explain “江湖.” Both words point to a world where people act inside rules that are not always written down.&lt;/p&gt;
+&lt;h2 id="section-2"&gt;翻译是一种社会语境映射 / Translation as social mapping&lt;/h2&gt;
+&lt;p&gt;A literal translation of “江湖” often loses the social texture. “Rivers and lakes” is poetic but opaque. “Underworld” is too criminal. “Martial world” works in wuxia contexts but misses modern uses.&lt;/p&gt;
+&lt;p&gt;Instead of asking for one perfect equivalent, I prefer mapping the function of the word in context. If “江湖” means informal power relations, &lt;em&gt;the game&lt;/em&gt; may be closer. If it means a romantic wandering world, another choice is needed.&lt;/p&gt;
+&lt;h2 id="section-3"&gt;为什么值得关注 / Why this matters&lt;/h2&gt;
+&lt;p&gt;Multilingual evaluation requires knowing when a word carries culture, not just information. A strong translation should preserve the relationship between speaker, listener, tone, and social world.&lt;/p&gt;
+&lt;p&gt;This is also why AI language systems need human judgment. Words like “江湖” are not solved by vocabulary matching. They require cultural reasoning.&lt;/p&gt;
+
+                </content></entry><entry><title>外国人在“迁就”你吗？ | Communication Accommodation Theory</title><id>https://kaliludan.github.io/post/communication-accommodation-theory/</id><link href="https://kaliludan.github.io/post/communication-accommodation-theory/"/><updated>2026-06-01T00:00:00.000Z</updated><summary type="html">&lt;p&gt;为什么与外国人交流时能听懂，听真实母语者对话却很难？从交际顺应理论看语速、语音与听者意识。&lt;br&gt;How speakers adapt pace, vocabulary and articulation to their listeners, and what that means for language learning.&lt;/p&gt;</summary><content type="html">&lt;p&gt;When people speak across languages, they rarely speak in a neutral way. They adjust.&lt;/p&gt;
+&lt;p&gt;A native English speaker may slow down, avoid idioms, choose simpler words, pronounce more clearly, or repeat key information when speaking with a non-native listener. This is not necessarily condescension. In linguistics, it can be understood through &lt;strong&gt;Communication Accommodation Theory&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2 id="section-1"&gt;交际顺应的具体表现 / What accommodation looks like&lt;/h2&gt;
+&lt;p&gt;Accommodation happens when speakers change their speech to reduce social or linguistic distance. In real conversations, this can include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;slower pacing&lt;/li&gt;
+&lt;li&gt;clearer articulation&lt;/li&gt;
+&lt;li&gt;simpler vocabulary&lt;/li&gt;
+&lt;li&gt;less slang&lt;/li&gt;
+&lt;li&gt;more explicit transitions&lt;/li&gt;
+&lt;li&gt;repeating or rephrasing difficult points&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;These changes are not only about grammar. They are about listener design: the speaker is estimating what the other person can process in real time.&lt;/p&gt;
+&lt;h2 id="section-2"&gt;学习者为什么容易误判自己的听力 / Why learners often misunderstand it&lt;/h2&gt;
+&lt;p&gt;Language learners sometimes think, “My listening is good because I understand foreigners when they talk to me.” But that may be a supported environment. The other person may be adjusting their speech.&lt;/p&gt;
+&lt;p&gt;The harder test is unscripted speech between native speakers: fast turn-taking, reduced sounds, jokes, incomplete sentences, and cultural references. That is where listening becomes less about vocabulary and more about processing speed and context prediction.&lt;/p&gt;
+&lt;h2 id="section-3"&gt;与语音及 AI 的关联 / Relevance to audio and AI&lt;/h2&gt;
+&lt;p&gt;For speech evaluation, accommodation matters because the same sentence can sound natural or unnatural depending on the listener, setting, and purpose. Clear speech, casual speech, classroom speech, customer-service speech, and peer-to-peer speech follow different norms.&lt;/p&gt;
+&lt;p&gt;When I evaluate spoken language, I listen for more than words: speed, stress, tone, hesitation, accent, listener awareness, and whether the delivery fits the communicative situation.&lt;/p&gt;
+
+                </content></entry><entry><title>Udacity 前端课程中文本地化 | Udacity Course Localization</title><id>https://kaliludan.github.io/post/udacity-course-localization/</id><link href="https://kaliludan.github.io/post/udacity-course-localization/"/><updated>2026-06-01T00:00:00.000Z</updated><summary type="html">&lt;p&gt;回顾 2017 年参与前端开发课程的中文本地化工作，以及技术翻译如何服务学习体验。&lt;br&gt;A 2017 web-development localization project and reflections on language as part of the learner experience.&lt;/p&gt;</summary><content type="html">&lt;p&gt;In 2017, I participated in the Chinese localization of a Udacity web development course. The project is archived here: &lt;a href="https://github.com/kaliludan/cn-frontend-development-basic" target="_blank" rel="noopener"&gt;github.com/kaliludan/cn-frontend-development-basic&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This work was a useful early example of what technical localization requires. It is not enough to translate terms word by word. A localized course has to preserve instructional clarity, technical accuracy, learner motivation, and the pacing of the original material.&lt;/p&gt;
+&lt;h2 id="section-1"&gt;技术本地化的要求 / What technical localization requires&lt;/h2&gt;
+&lt;p&gt;Front-end development courses contain a mix of code, interface language, conceptual explanation, and task instructions. Each type of text has a different translation constraint.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Code terms need consistency.&lt;/li&gt;
+&lt;li&gt;Instructions need to be short and actionable.&lt;/li&gt;
+&lt;li&gt;Explanations need to sound natural in Chinese without losing technical precision.&lt;/li&gt;
+&lt;li&gt;Examples need to make sense to learners who may not share the same cultural or educational background as the original audience.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="section-2"&gt;这个项目为什么仍有意义 / Why this project still matters&lt;/h2&gt;
+&lt;p&gt;This localization experience connects directly to my later work in digital content, language learning, and multilingual communication. It trained me to look at language as a user experience problem: if the wording is technically correct but hard to follow, the translation has failed.&lt;/p&gt;
+&lt;p&gt;For AI language work, this same principle applies. High-quality multilingual data should be accurate, natural, consistent, and useful for the person or model that needs to learn from it.&lt;/p&gt;
+
+                </content></entry><entry><title>曼谷贫民窟 | Bangkok Slums</title><id>https://kaliludan.github.io/post/documentary-photography-album-bangkok-slums-ji-shi-she-ying-ji-man-gu-pin-min-ku/</id><link href="https://kaliludan.github.io/post/documentary-photography-album-bangkok-slums-ji-shi-she-ying-ji-man-gu-pin-min-ku/"/><updated>2021-11-05T04:15:10.000Z</updated><summary type="html">&lt;p&gt;本科毕业摄影项目，以影像记录城市化中的家、资源分配与贫富差距。&lt;br&gt;An undergraduate documentary photography project exploring home, inequality and the relationship between people and cities.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;项目背景 / Project background&lt;/h2&gt;&lt;p&gt;曼谷贫民窟这个摄影集是我作为本科毕业作品的一个项目。疫情来临之前我本想把泰国贫富差距这个话题用一部纪录片的方式记录下来，但是后来出于对于摄影团队的安全考虑，这个话题我最终采用了摄影+多媒体的方式呈现。&lt;/p&gt;
+&lt;p class="translation" lang="en"&gt;&lt;span class="translation-label"&gt;English&lt;/span&gt;The photo collection "Slums of Bangkok" is a project for my undergraduate graduation thesis. Before the pandemic arrived, I initially planned to document the wealth gap in Thailand through a documentary, but later, for the safety of the photography team, I decided to present this topic through a combination of photography and multimedia.&lt;/p&gt;&lt;h2 id="section-2"&gt;家的概念 / The idea of home&lt;/h2&gt;&lt;p&gt;我想在这部作品中展示的东西有很多，包括家，贫富差距，人与城市。尤瓦尔·赫拉利在他的《人类简史》极力证明，人类曾在采集时代过着无忧无虑的富裕生活，而正是农业革命把人类逼上了一条需要时刻前进奋斗的道路。驯化动物，种植小麦，这些一刻也停不下来的工作带来了人口爆炸和过剩的粮食。也正是农业革命，让家的概念走进了人类的生活。我们需要仓库去储藏粮食，圈去养羊，还有离地比较近的炕头。&lt;/p&gt;
+&lt;p class="translation" lang="en"&gt;&lt;span class="translation-label"&gt;English&lt;/span&gt;There are many things I want to showcase in this work, including home, wealth disparity, and the relationship between people and cities. Yuval Harari strongly argued in his "Sapiens: A Brief History of Humankind" that humans once lived a carefree and prosperous life in the gathering era. It was the agricultural revolution that forced humans onto a path that required constant advancement and struggle. Domesticating animals, growing wheat, these ceaseless tasks led to population explosion and surplus food. It was also the agricultural revolution that brought the concept of "home" into human life. We needed warehouses to store food, pens to raise sheep, and beds that were closer to the ground.&lt;/p&gt;&lt;figure data-type="image" tabindex="1"&gt;&lt;img src="https://kaliludan.github.io/post-images/1687648725081.jpg" alt="曼谷贫民窟 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+&lt;h2 id="section-3"&gt;个人经历 / Personal perspective&lt;/h2&gt;&lt;p&gt;从个人的经历出发，我从小就四海为家，居无定所。在辗转腾挪之中我对家这个词的概念很模糊，但是我深切的感受到，搬家是非常不容易的。不过，仍然有的人一路打拼，孤注一掷落户到北京郊区；也有的人选择逃离北上广，来到偏远东北的鹤岗定居。他们有的是为了更好的资源，有的人则是逃离着压力。&lt;/p&gt;
+&lt;p class="translation" lang="en"&gt;&lt;span class="translation-label"&gt;English&lt;/span&gt;From my personal experience, I have been a nomad since childhood, without a permanent home. In my continual moving, the concept of "home" is blurry to me. However, I deeply feel that moving is not easy. Still, some people strive hard and stake everything on settling in the suburbs of Beijing; some people choose to escape from Beijing, Shanghai, and Guangzhou, and settle in Hegang, a remote city in the northeast. Some are seeking better resources, and some are escaping from stress.&lt;/p&gt;&lt;figure data-type="image" tabindex="2"&gt;&lt;img src="https://kaliludan.github.io/post-images/1687648740847.jpg" alt="曼谷贫民窟 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+&lt;h2 id="section-4"&gt;城市与资源 / Cities and resources&lt;/h2&gt;&lt;p&gt;在资源分配不平衡的城乡之间，城市的居所被赋予的意义似乎比仓库和炕头更多了。一间地理位置优越的房子意味着身份，收入，地位，教育和医疗资源。像曼谷这样GDP能占到全国40%的城市，许多泰国人不惜拖家带口逃离老家非法定居在这里，渴望着机会和金钱。我们就这样在城市化日新月异的进程中被异化着。摄影家 Sam Gregg 称这群人有着霓虹之梦（ Neon Dream ）。我也被他的这部摄影集启发，开始深入了解泰国贫民窟居民这一群体。&lt;/p&gt;
+&lt;p class="translation" lang="en"&gt;&lt;span class="translation-label"&gt;English&lt;/span&gt;In the imbalance between urban and rural resource allocation, the meaning assigned to urban dwellings seems to be more than that of warehouses and kang beds. A well-located house implies identity, income, status, educational, and medical resources. In cities like Bangkok, which accounts for 40% of the country's GDP, many Thais risk leaving their hometowns to settle here illegally, yearning for opportunities and money. Thus, we are being alienated in the process of urbanization that is changing day by day. Photographer Sam Gregg calls these people the "Neon Dream". I was inspired by his photo collection and began to delve into understanding this group of residents in the slums of Thailand.&lt;/p&gt;&lt;figure data-type="image" tabindex="3"&gt;&lt;img src="https://kaliludan.github.io/post-images/1687648756912.jpg" alt="曼谷贫民窟 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+
+                </content></entry><entry><title>用 Beautiful Soup 收集泰语学习素材 | A Web Crawler with Beautiful Soup</title><id>https://kaliludan.github.io/post/pa-chong-shou-ji-tai-yu-xue-xi-su-cai/</id><link href="https://kaliludan.github.io/post/pa-chong-shou-ji-tai-yu-xue-xi-su-cai/"/><updated>2021-10-12T22:07:03.000Z</updated><summary type="html">&lt;p&gt;从文章链接采集到正文解析与知识管理，记录 Python 学习素材爬虫的两次实现。&lt;br&gt;A Python project for collecting Thai-language study material, from link extraction to article parsing and organization.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;项目需求 / Project background&lt;/h2&gt;&lt;p&gt;Python中有大量的爬虫框架来实现网络内容爬取，但是实现一些静态的内容爬虫往往只需要一些简单的库。我最近有一个需求是爬取一个语言网站的专栏。网上泰语的学习资料非常少，而这个网站的‘每日泰语词汇’栏目我尤其喜欢。但是在手机上用微信公众号一页一页翻很麻烦，又不能汇总，所以我希望能一次性抓取下这个栏目的网页版的每个文章标题和链接，然后放进一个表格中。&lt;/p&gt;
+&lt;h2 id="section-2"&gt;迭代版本 / Revised implementation&lt;/h2&gt;
+&lt;p&gt;在一段时间后，对爬虫进行了一次迭代。主要针对之前的两个问题&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;没有采用面向对象式编程，代码复用性差，结构混乱。&lt;/li&gt;
+&lt;li&gt;只解析了链接，没有直接对链接内容进行直接分析。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;这次迭代通过三个函数分别从专业页到内容页进行了文本的存储和解析，并把最终的结果按照文章的标题存储为html文件等待进一步处理。&lt;/p&gt;
+&lt;pre&gt;&lt;code class="language-python"&gt;import requests
 from bs4 import BeautifulSoup
 import urllib
 
@@ -180,12 +120,12 @@ def parser_url():  # 从文章url中提取标题和正文的字典
     for url in result:
         response = urllib.request.urlopen(url)
         soup = BeautifulSoup(response, 'html.parser')  # 解析url
-        contents = soup.find(&quot;div&quot;, class_=&quot;article-content&quot;)
+        contents = soup.find("div", class_="article-content")
         try:
             contents.img.extract() #去除正文中的图片
         except:
             print('extract failed, no photos')
-        title = soup.find(&quot;h1&quot;, class_=&quot;title&quot;).text  # 仅保留所需的标题“每日一词”
+        title = soup.find("h1", class_="title").text  # 仅保留所需的标题“每日一词”
         titleflag = '每日一词'
         if titleflag in str(title):
             content[title] = [contents]
@@ -195,7 +135,7 @@ def parser_url():  # 从文章url中提取标题和正文的字典
 def write_txt(): #写入文件
     contents_dic = parser_url()
     for i, kv in enumerate(contents_dic.items()):
-        fo = open((&quot;%s.html&quot; % kv[0]), &quot;w&quot;)
+        fo = open(("%s.html" % kv[0]), "w")
         fo.write(kv[0])
         print('file %s is written' % kv[0])
         fo.write(str(kv[1]))
@@ -203,14 +143,14 @@ def write_txt(): #写入文件
     print('done')
 
 
-if __name__ == &quot;__main__&quot;:
+if __name__ == "__main__":
     write_txt()
-</code></pre>
-<figure data-type="image" tabindex="1"><img src="https://kaliludan.github.io/post-images/1644062447478.png" alt="" loading="lazy"></figure>
-<p><strong>前版本</strong></p>
-<p>简单分析这个网站后，发现url不是用<code>js</code>翻页的，所以用<code>for</code>循环直接一页一页过一遍即可。所以整体的思路是把每一页的title和链接直接用BS定位，然后分两条写进一个文件就可以了。<br>
-<img src="https://kaliludan.github.io/post-images/1636832806855.png" alt="" loading="lazy"></p>
-<pre><code class="language-python">import requests
+&lt;/code&gt;&lt;/pre&gt;
+&lt;figure data-type="image" tabindex="1"&gt;&lt;img src="https://kaliludan.github.io/post-images/1644062447478.png" alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+&lt;h2 id="section-3"&gt;原始版本 / Initial implementation&lt;/h2&gt;
+&lt;p&gt;简单分析这个网站后，发现url不是用&lt;code&gt;js&lt;/code&gt;翻页的，所以用&lt;code&gt;for&lt;/code&gt;循环直接一页一页过一遍即可。所以整体的思路是把每一页的title和链接直接用BS定位，然后分两条写进一个文件就可以了。&lt;br&gt;
+&lt;img src="https://kaliludan.github.io/post-images/1636832806855.png" alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/p&gt;
+&lt;pre&gt;&lt;code class="language-python"&gt;import requests
 from bs4 import BeautifulSoup
 import time
 
@@ -220,142 +160,62 @@ def get_html(address, page):`
     for news in soup.find_all('a', {'class': 'list-item-title'}):
         result = news.get('title') + 'https://th.hujiang.com' + news.get('href') + '\n'
         # print(result)
-        with open(&quot;cc.txt&quot;) as file:
+        with open("cc.txt") as file:
             f.write(result)
     return
 
 
-if __name__ == &quot;__main__&quot;:
-    f = open(&quot;cc.txt&quot;, 'w')
+if __name__ == "__main__":
+    f = open("cc.txt", 'w')
     for i in range(0, 2):
         time.sleep(1)
         link = 'https://th.hujiang.com/new/c19020/page' + str(i)
         get_html(link, 0)
 f.close()
-</code></pre>
-<p>虽然网站缺乏反爬机制，但是适当的暂停还是更加安全。因此翻页过程中我象征性加了1秒的延时。经过一段时间，最终结果如下。<br>
-<img src="https://kaliludan.github.io/post-images/1636831973295.png" alt="" loading="lazy"><br>
-最终爬出来大概7000多篇文章，此时如何管理和清洗这些链接成了关键。我也想过用内容提取每一页的内容，然后输出成PDF或是其他文件。但是这样不光数据量大，浏览和整理也成问题。最好的解决方案还是合并链接到标题，然后导入到知识管理软件里一键浏览器访问。<br>
-<img src="https://kaliludan.github.io/post-images/1636831420409.png" alt="" loading="lazy"><br>
-Notion承受不住太大的数据量，表格100行以上就出现预加载缓慢，而且在移动端上还容易误触。经过试验，Notion更适合以CSV的形式呈现这些数据。于是在EXCEL中重新整理数据，然后在副表中用函数一点点调用想阅读的部分，然后导出CSV到Notion就可以了。在手机端也可以凑合用。</p>
-]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Documentary - Project Koh Sak X Animated Plastic | 纪录片 - 保护Sak岛计划 X 定格塑料]]></title>
-        <id>https://kaliludan.github.io/post/documentary-animated-plastic-or-ji-lu/</id>
-        <link href="https://kaliludan.github.io/post/documentary-animated-plastic-or-ji-lu/">
-        </link>
-        <updated>2021-09-01T04:19:57.000Z</updated>
-        <summary type="html"><![CDATA[<p>Sak岛是距离Pattaya的一个不到0.05平方千米的小岛，只有南北两片不大的沙滩。许多游客会在一日游的途中来到这里潜水或者休息。相比于其他岛屿，这个小岛名不见经传。但是令人吃惊的是很多国家领导人，东南亚皇室成员，欧洲贵族甚至登月的阿姆斯特丹都曾造访于此并留下手印。</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>Sak岛是距离Pattaya的一个不到0.05平方千米的小岛，只有南北两片不大的沙滩。许多游客会在一日游的途中来到这里潜水或者休息。相比于其他岛屿，这个小岛名不见经传。但是令人吃惊的是很多国家领导人，东南亚皇室成员，欧洲贵族甚至登月的阿姆斯特丹都曾造访于此并留下手印。</p>
-<!-- more -->
-<p>随着游客的绝迹，这座小岛在后疫情时期变得格外安静。珊瑚，海胆这些脆弱的生物也重新焕发了生机。随着Wayne博士行走在这片小小的岛上，我们能清楚得了解到生活垃圾，工业塑料如何影响到大自然生态。像是一个塑料袋如何囚禁沙子，又或是海底行走这个游客项目怎么影响了水下的鱼类生态活动和珊瑚的褪色。<br>
-将岛上塑料垃圾收集，分类，清洗再制作成定格动画。Millie导演的这部光怪陆离的动画也许会给我们带来一丝警醒，责任离每个人都并不远，只是时常我们对其漠不关心，视而不见。<br>
-<img src="https://kaliludan.github.io/post-images/1636901737509.jpg" alt="" loading="lazy"></p>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/tBPJn4psSXI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Short Film - The Photographer | 短片 - 摄影师]]></title>
-        <id>https://kaliludan.github.io/post/short-film-project-the-photographer/</id>
-        <link href="https://kaliludan.github.io/post/short-film-project-the-photographer/">
-        </link>
-        <updated>2021-06-16T00:18:20.000Z</updated>
-        <summary type="html"><![CDATA[<p>The photographer是我和导演Darius Chirasanta合作拍摄的一部学生短片。这部短片讲述了一个沉默寡言，备受欺凌，但用影像与世界沟通的男生，遇见一个性格开朗的女生的故事。</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>The photographer是我和导演Darius Chirasanta合作拍摄的一部学生短片。这部短片讲述了一个沉默寡言，备受欺凌，但用影像与世界沟通的男生，遇见一个性格开朗的女生的故事。</p>
-<!-- more -->
-<p>我在这部短片中主要担任DOP的位置。非常可惜由于部分工期的问题，这部片子和剧本出入很大，导致很多人物的逻辑动机和弧光发展不完全。视觉上这部片子采用了很大大胆的低光外景镜头，这给前后期制作都带来了很多挑战。最终的调色后期部分也有些值得诟病的点，比如对比度过高的问题，叠加到曝光不足的前期上，变得更加致命。但是这部片子的制作依然给我带来了很多项目管理和调度的经验。<br>
-<img src="https://kaliludan.github.io/post-images/1636901708032.jpg" alt="" loading="lazy"></p>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/AaOLpokcb6E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cinematic Vlogs | 电影感Vlogs合集]]></title>
-        <id>https://kaliludan.github.io/post/cinematic-vlogs/</id>
-        <link href="https://kaliludan.github.io/post/cinematic-vlogs/">
-        </link>
-        <updated>2021-05-10T16:07:51.000Z</updated>
-        <summary type="html"><![CDATA[<p>这些是我在拿到BMPCC4K之后用来测试相机的一批一到两分钟的小短片，每一个项目的制作周期都在一到两天之间。</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>这些是我在拿到BMPCC4K之后用来测试相机的一批一到两分钟的小短片，每一个项目的制作周期都在一到两天之间。</p>
-<!-- more -->
-<iframe width="560" height="315" src="https://www.youtube.com/embed/1ShzUKnFY0g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/8XTUe5ORhWI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/hjB2OmGXYeY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Documentary - Thai Amulets Study | 纪录片 - 寻秘古曼童]]></title>
-        <id>https://kaliludan.github.io/post/documentary - kumanthong/</id>
-        <link href="https://kaliludan.github.io/post/documentary - kumanthong/">
-        </link>
-        <updated>2021-05-06T17:11:53.000Z</updated>
-        <summary type="html"><![CDATA[<p>这部我执导的纪录片研究了古曼童这一泰国文化的渊源，发展和影响，在Youtube上引起了很多相关神秘学的爱好者的关注。在制作人的努力下我们有幸采访到了很多古曼童的收藏家和当今最有影响力的古曼童法师。而作为观点的补充，影片也从保守派佛教的角度引入了一些反思的看法。</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>这部我执导的纪录片研究了古曼童这一泰国文化的渊源，发展和影响，在Youtube上引起了很多相关神秘学的爱好者的关注。在制作人的努力下我们有幸采访到了很多古曼童的收藏家和当今最有影响力的古曼童法师。而作为观点的补充，影片也从保守派佛教的角度引入了一些反思的看法。</p>
-<!-- more -->
-<figure data-type="image" tabindex="1"><img src="https://kaliludan.github.io/post-images/1636901667692.jpg" alt="" loading="lazy"></figure>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6vSrNUtMxzE
-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reality Show Pilot - The Great Asian Tour | 真人秀试播集 - 伟大亚洲之旅]]></title>
-        <id>https://kaliludan.github.io/post/reality-show-trailer/</id>
-        <link href="https://kaliludan.github.io/post/reality-show-trailer/">
-        </link>
-        <updated>2021-04-13T20:16:26.000Z</updated>
-        <summary type="html"><![CDATA[<p>这部真人秀是我在流行文化课程中的一份作业，节目形式借鉴了很多韩国的真人秀，但是内核是文化融合。我觉得真人秀和纪录片一样，前期再周密的策划只占很小一部分，很多惊喜都是拍摄间不经意得到的。</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>这部真人秀是我在流行文化课程中的一份作业，节目形式借鉴了很多韩国的真人秀，但是内核是文化融合。我觉得真人秀和纪录片一样，前期再周密的策划只占很小一部分，很多惊喜都是拍摄间不经意得到的。</p>
-<!-- more -->
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sG2IfIuqUaw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Short Film - 5 Baht | 短片 - 五铢漫画家]]></title>
-        <id>https://kaliludan.github.io/post/short-film-5-baht-or-duan-pian-wu-zhu-man-hua/</id>
-        <link href="https://kaliludan.github.io/post/short-film-5-baht-or-duan-pian-wu-zhu-man-hua/">
-        </link>
-        <updated>2021-03-24T00:36:54.000Z</updated>
-        <summary type="html"><![CDATA[<p>五铢漫画家 5 baht 是我另一部担任DOP的学生短片。故事讲述了一个怀旧的女孩不忍看到过去的事物离她而去的故事。</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>五铢漫画家 5 baht 是我另一部担任DOP的学生短片。故事讲述了一个怀旧的女孩不忍看到过去的事物离她而去的故事。</p>
-<!-- more -->
-<p>我很早就爱上这个故事的内核，但是同样由于工期和团队的原因，剧本很多部分没有得到实现。这个故事来源于真实的生活。泰国遍地可见的711出售一种售价仅仅5泰铢的漫画，但渐渐这些漫画也在2020年左右不再出售了。这个怀旧的主题让我联想到前段时间泰国的一部文艺电影《就爱断舍离》 (Happy Old Year)。电影通过一个送还旧物的故事讲述了物品，告别，寄托，承诺，救赎。<br>
-<img src="https://kaliludan.github.io/post-images/1636868379384.jpg" alt="" loading="lazy"><br>
-《五铢漫画家》为了追求呈现出类似的质感，甚至租下了与《就爱断舍离》完全一样的场地。但是遗憾的是，这部影片终究沦落成了一部夸张和跳跃的学生短片。我觉得问题的本质是导演太过追求形式美而忽略了追求故事性和真实性。影片的主要场景，这个临街的落地窗底商，理论上没有任何一个艺术家或者作者会选择在这种环境下创作。不光如此，这个落地窗导致的穿帮，复杂的光线变化也导致了全片最关键的场景完全得不到控制。结果这个场地不光花光了大量预算，还带来了反效果。<br>
-<img src="https://kaliludan.github.io/post-images/1636868369291.jpg" alt="" loading="lazy"></p>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VhQo3E-mx20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Documentary Advertisement - Jiebian JiLin Kebab | 纪录片广告 - 街边儿吉林BBQ]]></title>
-        <id>https://kaliludan.github.io/post/advertisement - Jiebian/</id>
-        <link href="https://kaliludan.github.io/post/advertisement - Jiebian/">
-        </link>
-        <updated>2020-09-30T15:54:38.000Z</updated>
-        <summary type="html"><![CDATA[<p>这部广告纪录片是我早年期间的作品。影片使用了Gopro4作为主力相机，还用到了一些航拍和5D3 RAW流程进行了一场纪录片式的拍摄，跟踪三个创业者在品牌创始阶段的一些想法和经历。</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>这部广告纪录片是我早年期间的作品。影片使用了Gopro4作为主力相机，还用到了一些航拍和5D3 RAW流程进行了一场纪录片式的拍摄，跟踪三个创业者在品牌创始阶段的一些想法和经历。</p>
-<!-- more -->
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Ww0d88R6dXI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Documentary photography album - Prasuarthon Small Pet Hospital | 纪实摄影集 - 小小宠物医院]]></title>
-        <id>https://kaliludan.github.io/post/documentary-photography-album-prasuarthon-small-pet-hospital-ji-shi-she-ying-ji-xiao-xiao-chong-wu-yi-yuan/</id>
-        <link href="https://kaliludan.github.io/post/documentary-photography-album-prasuarthon-small-pet-hospital-ji-shi-she-ying-ji-xiao-xiao-chong-wu-yi-yuan/">
-        </link>
-        <updated>2020-04-30T15:23:47.000Z</updated>
-        <summary type="html"><![CDATA[<p>玛希隆大学以医学专业闻名泰国，这家位于大学的附属宠物医院也久负盛名。2019年，我有幸在院内获许记录了宠物们与他们的主人们的一些日常的片段，如下整理成册。</p>
-]]></summary>
-        <content type="html"><![CDATA[<p>玛希隆大学以医学专业闻名泰国，这家位于大学的附属宠物医院也久负盛名。2019年，我有幸在院内获许记录了宠物们与他们的主人们的一些日常的片段，如下整理成册。</p>
-<!-- more -->
-<figure data-type="image" tabindex="1"><img src="https://kaliludan.github.io/post-images/1687648927158.jpg" alt="" loading="lazy"></figure>
-<figure data-type="image" tabindex="2"><img src="https://kaliludan.github.io/post-images/1687648935481.jpg" alt="" loading="lazy"></figure>
-<figure data-type="image" tabindex="3"><img src="https://kaliludan.github.io/post-images/1687648946625.jpg" alt="" loading="lazy"></figure>
-<figure data-type="image" tabindex="4"><img src="https://kaliludan.github.io/post-images/1687648953545.jpg" alt="" loading="lazy"></figure>
-<figure data-type="image" tabindex="5"><img src="https://kaliludan.github.io/post-images/1687648963710.jpg" alt="" loading="lazy"></figure>
-<figure data-type="image" tabindex="6"><img src="https://kaliludan.github.io/post-images/1687648974382.jpg" alt="" loading="lazy"></figure>
-]]></content>
-    </entry>
-</feed>
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;虽然网站缺乏反爬机制，但是适当的暂停还是更加安全。因此翻页过程中我象征性加了1秒的延时。经过一段时间，最终结果如下。&lt;br&gt;
+&lt;img src="https://kaliludan.github.io/post-images/1636831973295.png" alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" loading="lazy" decoding="async"&gt;&lt;br&gt;
+最终爬出来大概7000多篇文章，此时如何管理和清洗这些链接成了关键。我也想过用内容提取每一页的内容，然后输出成PDF或是其他文件。但是这样不光数据量大，浏览和整理也成问题。最好的解决方案还是合并链接到标题，然后导入到知识管理软件里一键浏览器访问。&lt;br&gt;
+&lt;img src="https://kaliludan.github.io/post-images/1636831420409.png" alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" loading="lazy" decoding="async"&gt;&lt;br&gt;
+Notion承受不住太大的数据量，表格100行以上就出现预加载缓慢，而且在移动端上还容易误触。经过试验，Notion更适合以CSV的形式呈现这些数据。于是在EXCEL中重新整理数据，然后在副表中用函数一点点调用想阅读的部分，然后导出CSV到Notion就可以了。在手机端也可以凑合用。&lt;/p&gt;
+
+                </content></entry><entry><title>保护 Sak 岛计划 × 定格塑料 | Project Koh Sak × Animated Plastic</title><id>https://kaliludan.github.io/post/documentary-animated-plastic-or-ji-lu/</id><link href="https://kaliludan.github.io/post/documentary-animated-plastic-or-ji-lu/"/><updated>2021-09-01T04:19:57.000Z</updated><summary type="html">&lt;p&gt;通过岛屿生态纪录与定格动画，呈现旅游、塑料垃圾及环境责任。&lt;br&gt;A documentary and stop-motion project exploring tourism, plastic waste and the marine environment of Koh Sak.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;岛屿与旅游 / The island&lt;/h2&gt;&lt;p&gt;Sak岛是距离Pattaya的一个不到0.05平方千米的小岛，只有南北两片不大的沙滩。许多游客会在一日游的途中来到这里潜水或者休息。相比于其他岛屿，这个小岛名不见经传。但是令人吃惊的是很多国家领导人，东南亚皇室成员，欧洲贵族甚至登月的阿姆斯特丹都曾造访于此并留下手印。&lt;/p&gt;
+&lt;h2 id="section-2"&gt;环境观察与动画创作 / Environment &amp;amp; animation&lt;/h2&gt;&lt;p&gt;随着游客的绝迹，这座小岛在后疫情时期变得格外安静。珊瑚，海胆这些脆弱的生物也重新焕发了生机。随着Wayne博士行走在这片小小的岛上，我们能清楚得了解到生活垃圾，工业塑料如何影响到大自然生态。像是一个塑料袋如何囚禁沙子，又或是海底行走这个游客项目怎么影响了水下的鱼类生态活动和珊瑚的褪色。&lt;br&gt;
+将岛上塑料垃圾收集，分类，清洗再制作成定格动画。Millie导演的这部光怪陆离的动画也许会给我们带来一丝警醒，责任离每个人都并不远，只是时常我们对其漠不关心，视而不见。&lt;br&gt;
+&lt;img src="https://kaliludan.github.io/post-images/1636901737509.jpg" alt="保护 Sak 岛计划 × 定格塑料 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/p&gt;
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/tBPJn4psSXI" title="Project Koh Sak × Animated Plastic – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+
+                &lt;a href="https://www.youtube.com/watch?v=tBPJn4psSXI" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;</content></entry><entry><title>摄影师 | The Photographer</title><id>https://kaliludan.github.io/post/short-film-project-the-photographer/</id><link href="https://kaliludan.github.io/post/short-film-project-the-photographer/"/><updated>2021-06-16T00:18:20.000Z</updated><summary type="html">&lt;p&gt;担任学生短片摄影指导，回顾低光外景、人物叙事与项目调度。&lt;br&gt;A student short film collaboration, with reflections on cinematography, low-light location work and production constraints.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;故事背景 / Story&lt;/h2&gt;&lt;p&gt;The photographer是我和导演Darius Chirasanta合作拍摄的一部学生短片。这部短片讲述了一个沉默寡言，备受欺凌，但用影像与世界沟通的男生，遇见一个性格开朗的女生的故事。&lt;/p&gt;
+&lt;h2 id="section-2"&gt;摄影与制作反思 / Cinematography &amp;amp; reflections&lt;/h2&gt;&lt;p&gt;我在这部短片中主要担任DOP的位置。非常可惜由于部分工期的问题，这部片子和剧本出入很大，导致很多人物的逻辑动机和弧光发展不完全。视觉上这部片子采用了很大大胆的低光外景镜头，这给前后期制作都带来了很多挑战。最终的调色后期部分也有些值得诟病的点，比如对比度过高的问题，叠加到曝光不足的前期上，变得更加致命。但是这部片子的制作依然给我带来了很多项目管理和调度的经验。&lt;br&gt;
+&lt;img src="https://kaliludan.github.io/post-images/1636901708032.jpg" alt="摄影师 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/p&gt;
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/AaOLpokcb6E" title="The Photographer – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+                &lt;a href="https://www.youtube.com/watch?v=AaOLpokcb6E" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;</content></entry><entry><title>电影感 Vlog 合集 | Cinematic Vlogs</title><id>https://kaliludan.github.io/post/cinematic-vlogs/</id><link href="https://kaliludan.github.io/post/cinematic-vlogs/"/><updated>2021-05-10T16:07:51.000Z</updated><summary type="html">&lt;p&gt;使用 BMPCC 4K 拍摄的一组一至两分钟短片，记录短周期影像创作与相机测试。&lt;br&gt;A collection of short cinematic experiments made with the BMPCC 4K.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;创作背景 / Creative experiments&lt;/h2&gt;&lt;p&gt;这些是我在拿到BMPCC4K之后用来测试相机的一批一到两分钟的小短片，每一个项目的制作周期都在一到两天之间。&lt;/p&gt;
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/1ShzUKnFY0g" title="Cinematic Vlogs – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+&lt;a href="https://www.youtube.com/watch?v=1ShzUKnFY0g" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/8XTUe5ORhWI" title="Cinematic Vlogs – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+&lt;a href="https://www.youtube.com/watch?v=8XTUe5ORhWI" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/hjB2OmGXYeY" title="Cinematic Vlogs – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+                &lt;a href="https://www.youtube.com/watch?v=hjB2OmGXYeY" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;</content></entry><entry><title>寻秘古曼童 | Thai Amulets Study</title><id>https://kaliludan.github.io/post/documentary%20-%20kumanthong/</id><link href="https://kaliludan.github.io/post/documentary%20-%20kumanthong/"/><updated>2021-05-06T17:11:53.000Z</updated><summary type="html">&lt;p&gt;从收藏者、法师与佛教观点出发，记录古曼童文化的渊源、发展和影响。&lt;br&gt;A documentary looking at the origins, development and cultural influence of Thai Kuman Thong traditions.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;纪录片介绍 / About the documentary&lt;/h2&gt;&lt;p&gt;这部我执导的纪录片研究了古曼童这一泰国文化的渊源，发展和影响，在Youtube上引起了很多相关神秘学的爱好者的关注。在制作人的努力下我们有幸采访到了很多古曼童的收藏家和当今最有影响力的古曼童法师。而作为观点的补充，影片也从保守派佛教的角度引入了一些反思的看法。&lt;/p&gt;
+&lt;figure data-type="image" tabindex="1"&gt;&lt;img src="https://kaliludan.github.io/post-images/1636901667692.jpg" alt="寻秘古曼童 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/6vSrNUtMxzE" title="Thai Amulets Study – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+                &lt;a href="https://www.youtube.com/watch?v=6vSrNUtMxzE" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;</content></entry><entry><title>伟大亚洲之旅 | The Great Asian Tour</title><id>https://kaliludan.github.io/post/reality-show-trailer/</id><link href="https://kaliludan.github.io/post/reality-show-trailer/"/><updated>2021-04-13T20:16:26.000Z</updated><summary type="html">&lt;p&gt;流行文化课程真人秀试播集，以文化融合为主题，记录拍摄中的意外与发现。&lt;br&gt;A reality-show pilot exploring cultural exchange and the spontaneity of documentary-style production.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;节目介绍 / About the pilot&lt;/h2&gt;&lt;p&gt;这部真人秀是我在流行文化课程中的一份作业，节目形式借鉴了很多韩国的真人秀，但是内核是文化融合。我觉得真人秀和纪录片一样，前期再周密的策划只占很小一部分，很多惊喜都是拍摄间不经意得到的。&lt;/p&gt;
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/sG2IfIuqUaw" title="The Great Asian Tour – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+
+                &lt;a href="https://www.youtube.com/watch?v=sG2IfIuqUaw" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;</content></entry><entry><title>五铢漫画家 | 5 Baht</title><id>https://kaliludan.github.io/post/short-film-5-baht-or-duan-pian-wu-zhu-man-hua/</id><link href="https://kaliludan.github.io/post/short-film-5-baht-or-duan-pian-wu-zhu-man-hua/"/><updated>2021-03-24T00:36:54.000Z</updated><summary type="html">&lt;p&gt;围绕逐渐消失的五铢漫画，回顾怀旧主题、场地选择与摄影制作中的取舍。&lt;br&gt;A student short film about nostalgia, with a cinematographer’s reflection on location and production decisions.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;故事与创作 / Story &amp;amp; production&lt;/h2&gt;&lt;p&gt;五铢漫画家 5 baht 是我另一部担任DOP的学生短片。故事讲述了一个怀旧的女孩不忍看到过去的事物离她而去的故事。&lt;/p&gt;
+&lt;h2 id="section-2"&gt;摄影与制作反思 / Cinematography &amp;amp; reflections&lt;/h2&gt;&lt;p&gt;我很早就爱上这个故事的内核，但是同样由于工期和团队的原因，剧本很多部分没有得到实现。这个故事来源于真实的生活。泰国遍地可见的711出售一种售价仅仅5泰铢的漫画，但渐渐这些漫画也在2020年左右不再出售了。这个怀旧的主题让我联想到前段时间泰国的一部文艺电影《就爱断舍离》 (Happy Old Year)。电影通过一个送还旧物的故事讲述了物品，告别，寄托，承诺，救赎。&lt;br&gt;
+&lt;img src="https://kaliludan.github.io/post-images/1636868379384.jpg" alt="五铢漫画家 · 原文配图" loading="lazy" decoding="async"&gt;&lt;br&gt;
+《五铢漫画家》为了追求呈现出类似的质感，甚至租下了与《就爱断舍离》完全一样的场地。但是遗憾的是，这部影片终究沦落成了一部夸张和跳跃的学生短片。我觉得问题的本质是导演太过追求形式美而忽略了追求故事性和真实性。影片的主要场景，这个临街的落地窗底商，理论上没有任何一个艺术家或者作者会选择在这种环境下创作。不光如此，这个落地窗导致的穿帮，复杂的光线变化也导致了全片最关键的场景完全得不到控制。结果这个场地不光花光了大量预算，还带来了反效果。&lt;br&gt;
+&lt;img src="https://kaliludan.github.io/post-images/1636868369291.jpg" alt="五铢漫画家 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/p&gt;
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/VhQo3E-mx20" title="5 Baht – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+                &lt;a href="https://www.youtube.com/watch?v=VhQo3E-mx20" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;</content></entry><entry><title>街边儿吉林 BBQ | Jiebian Jilin Kebab</title><id>https://kaliludan.github.io/post/advertisement%20-%20Jiebian/</id><link href="https://kaliludan.github.io/post/advertisement%20-%20Jiebian/"/><updated>2020-09-30T15:54:38.000Z</updated><summary type="html">&lt;p&gt;以纪录片式广告记录三个创业者在品牌创立阶段的想法和经历。&lt;br&gt;A documentary-style advertisement following three entrepreneurs in the early stages of their brand.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;项目背景 / Project background&lt;/h2&gt;&lt;p&gt;这部广告纪录片是我早年期间的作品。影片使用了Gopro4作为主力相机，还用到了一些航拍和5D3 RAW流程进行了一场纪录片式的拍摄，跟踪三个创业者在品牌创始阶段的一些想法和经历。&lt;/p&gt;
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/Ww0d88R6dXI" title="Jiebian Jilin Kebab – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+
+                &lt;a href="https://www.youtube.com/watch?v=Ww0d88R6dXI" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;</content></entry><entry><title>小小宠物医院 | Prasuarthon Small Pet Hospital</title><id>https://kaliludan.github.io/post/documentary-photography-album-prasuarthon-small-pet-hospital-ji-shi-she-ying-ji-xiao-xiao-chong-wu-yi-yuan/</id><link href="https://kaliludan.github.io/post/documentary-photography-album-prasuarthon-small-pet-hospital-ji-shi-she-ying-ji-xiao-xiao-chong-wu-yi-yuan/"/><updated>2020-04-30T15:23:47.000Z</updated><summary type="html">&lt;p&gt;2019 年在玛希隆大学附属宠物医院记录宠物与主人日常的摄影集。&lt;br&gt;A 2019 documentary photo essay capturing everyday moments between pets and their owners at a university-affiliated animal hospital.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;摄影背景 / Background&lt;/h2&gt;&lt;p&gt;玛希隆大学以医学专业闻名泰国，这家位于大学的附属宠物医院也久负盛名。2019年，我有幸在院内获许记录了宠物们与他们的主人们的一些日常的片段，如下整理成册。&lt;/p&gt;
+&lt;h2 id="section-2"&gt;摄影集 / Photo essay&lt;/h2&gt;&lt;div class="gallery-grid"&gt;&lt;figure data-type="image" tabindex="1"&gt;&lt;img src="https://kaliludan.github.io/post-images/1687648927158.jpg" alt="小小宠物医院 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+&lt;figure data-type="image" tabindex="2"&gt;&lt;img src="https://kaliludan.github.io/post-images/1687648935481.jpg" alt="小小宠物医院 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+&lt;figure data-type="image" tabindex="3"&gt;&lt;img src="https://kaliludan.github.io/post-images/1687648946625.jpg" alt="小小宠物医院 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+&lt;figure data-type="image" tabindex="4"&gt;&lt;img src="https://kaliludan.github.io/post-images/1687648953545.jpg" alt="小小宠物医院 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+&lt;figure data-type="image" tabindex="5"&gt;&lt;img src="https://kaliludan.github.io/post-images/1687648963710.jpg" alt="小小宠物医院 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+&lt;figure data-type="image" tabindex="6"&gt;&lt;img src="https://kaliludan.github.io/post-images/1687648974382.jpg" alt="小小宠物医院 · 原文配图" loading="lazy" decoding="async"&gt;&lt;/figure&gt;
+
+                &lt;/div&gt;</content></entry><entry><title>情迷海参崴 | Obsession with Vladivostok</title><id>https://kaliludan.github.io/post/obsession-with-vladivostok-qing-mi-hai-can-wei/</id><link href="https://kaliludan.github.io/post/obsession-with-vladivostok-qing-mi-hai-can-wei/"/><updated>2018-10-31T00:00:00Z</updated><summary type="html">&lt;p&gt;冰雪、阳光与异乡的疏离感，一段关于俄罗斯远东城市的旅行影像。&lt;br&gt;A travel film about the snowy streets, winter light and emotional texture of Vladivostok.&lt;/p&gt;</summary><content type="html">&lt;h2 id="section-1"&gt;旅行手记 / Travel notes&lt;/h2&gt;&lt;p&gt;这是我一次去海参崴的旅行记录下来的见闻。俄罗斯是一个神秘的国家，而位处远东的海参崴是这片迷雾中的珍宝。在冰天雪地中，每一丝阳光带来的温暖都能让人感觉到一种异样，那是一种朴素的事物中蕴含的珍贵。这种复杂的情绪夹杂着异国他乡的疏离感，让人心潮澎湃，又变得脆弱敏感。&lt;/p&gt;
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/F4ZzCDYiDaQ" title="Obsession with Vladivostok – video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"&gt;&lt;/iframe&gt;
+                &lt;a href="https://www.youtube.com/watch?v=F4ZzCDYiDaQ" class="video-link" target="_blank" rel="noopener noreferrer"&gt;在 YouTube 打开 / Watch on YouTube&lt;/a&gt;</content></entry></feed>
