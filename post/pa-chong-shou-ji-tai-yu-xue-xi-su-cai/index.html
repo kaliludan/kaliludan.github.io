@@ -1,13 +1,28 @@
-<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>用 Beautiful Soup 收集泰语学习素材 | A Web Crawler with Beautiful Soup | Wildcard Studio</title><meta name="description" content="从文章链接采集到正文解析与知识管理，记录 Python 学习素材爬虫的两次实现。 A Python project for collecting Thai-language study material, from link extraction to article parsing and organization."><meta property="og:type" content="article"><meta property="og:title" content="用 Beautiful Soup 收集泰语学习素材 | A Web Crawler with Beautiful Soup | Wildcard Studio"><meta property="og:description" content="从文章链接采集到正文解析与知识管理，记录 Python 学习素材爬虫的两次实现。 A Python project for collecting Thai-language study material, from link extraction to article parsing and organization."><meta property="og:url" content="https://kaliludan.github.io/post/pa-chong-shou-ji-tai-yu-xue-xi-su-cai/"><link rel="canonical" href="https://kaliludan.github.io/post/pa-chong-shou-ji-tai-yu-xue-xi-su-cai/"><meta property="og:image" content="https://kaliludan.github.io/post-images/editorial/crawler.svg"><link rel="icon" href="/favicon.ico"><link rel="alternate" type="application/atom+xml" title="Wildcard Studio" href="/atom.xml"><link rel="stylesheet" href="/styles/editorial.css"></head><body><a class="skip" href="#main">跳至内容 / Skip to content</a><header class="masthead"><div class="shell"><a href="/" class="brand"><span class="brand-mark" aria-hidden="true">W</span><span><strong>Wildcard Studio</strong><small>Junjie Qian · Portfolio</small></span></a><nav class="nav" aria-label="Main navigation"><a href="/">首页 Home</a><a href="/archives/">归档 Archives</a><a href="/tags/">标签 Tags</a><a href="/post/about/">关于 About</a><a href="/search/">⌕ 搜索</a></nav></div></header><main id="main" class="shell"><article class="article"><header class="article-head"><div class="breadcrumb"><a href="/">首页 Home</a><span>/</span><a href="/tag/I3EfZ_YQc/">技术项目</a></div><div class="meta"><span class="category">技术与本地化</span><span>·</span><time datetime="2021-10-12">2021-10-12</time><span>·</span><span>Junjie Qian</span></div><h1>用 Beautiful Soup 收集泰语学习素材</h1><p class="subtitle" lang="en">A Web Crawler with Beautiful Soup</p><div class="deck"><p>从文章链接采集到正文解析与知识管理，记录 Python 学习素材爬虫的两次实现。</p><p class="en" lang="en">A Python project for collecting Thai-language study material, from link extraction to article parsing and organization.</p></div></header><div class="cover"><img src="/post-images/editorial/crawler.svg" alt="用 Beautiful Soup 收集泰语学习素材 · A Web Crawler with Beautiful Soup" fetchpriority="high" decoding="async"><span class="cover-label">Coding</span></div><div class="read-grid"><aside class="toc"><b>文章目录 / Contents</b><a href="#section-1">项目需求 / Project background</a><a href="#section-2">迭代版本 / Revised implementation</a><a href="#section-3">原始版本 / Initial implementation</a></aside><div class="prose"><h2 id="section-1">项目需求 / Project background</h2><p>Python中有大量的爬虫框架来实现网络内容爬取，但是实现一些静态的内容爬虫往往只需要一些简单的库。我最近有一个需求是爬取一个语言网站的专栏。网上泰语的学习资料非常少，而这个网站的‘每日泰语词汇’栏目我尤其喜欢。但是在手机上用微信公众号一页一页翻很麻烦，又不能汇总，所以我希望能一次性抓取下这个栏目的网页版的每个文章标题和链接，然后放进一个表格中。</p>
-<h2 id="section-2">迭代版本 / Revised implementation</h2>
-<p>在一段时间后，对爬虫进行了一次迭代。主要针对之前的两个问题</p>
-<ol>
-<li>没有采用面向对象式编程，代码复用性差，结构混乱。</li>
-<li>只解析了链接，没有直接对链接内容进行直接分析。</li>
-</ol>
-<p>这次迭代通过三个函数分别从专业页到内容页进行了文本的存储和解析，并把最终的结果按照文章的标题存储为html文件等待进一步处理。</p>
-<pre><code class="language-python">import requests
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>用 Beautiful Soup 收集泰语学习素材 | A Web Crawler with Beautiful Soup | Wildcard Studio</title><meta content="从文章链接采集到正文解析与知识管理，记录 Python 学习素材爬虫的两次实现。 A Python project for collecting Thai-language study material, from link extraction to article parsing and organization." name="description"/><meta content="article" property="og:type"/><meta content="用 Beautiful Soup 收集泰语学习素材 | A Web Crawler with Beautiful Soup | Wildcard Studio" property="og:title"/><meta content="从文章链接采集到正文解析与知识管理，记录 Python 学习素材爬虫的两次实现。 A Python project for collecting Thai-language study material, from link extraction to article parsing and organization." property="og:description"/><meta content="https://kaliludan.github.io/post/pa-chong-shou-ji-tai-yu-xue-xi-su-cai/" property="og:url"/><link href="https://kaliludan.github.io/post/pa-chong-shou-ji-tai-yu-xue-xi-su-cai/" rel="canonical"/><meta content="https://kaliludan.github.io/post-images/editorial/crawler.svg" property="og:image"/><link href="/favicon.ico" rel="icon"/><link href="/atom.xml" rel="alternate" title="Wildcard Studio" type="application/atom+xml"/><link href="/styles/editorial.css" rel="stylesheet"/></head><body><a class="skip" href="#main">跳至内容 / Skip to content</a><header class="masthead"><div class="shell"><a class="brand" href="/"><span aria-hidden="true" class="brand-mark">W</span><span><strong>Wildcard Studio</strong><small>Junjie Qian · Portfolio</small></span></a><nav aria-label="Main navigation" class="nav"><a href="/">首页 Home</a><a href="/archives/">归档 Archives</a><a href="/tags/">标签 Tags</a><a href="/post/about/">关于 About</a><a href="/search/">⌕ 搜索</a></nav></div></header><main class="shell" id="main"><article class="article"><header class="article-head"><div class="breadcrumb"><a href="/">首页 Home</a><span>/</span><a href="/tag/I3EfZ_YQc/">技术项目</a></div><div class="meta"><span class="category">技术与本地化</span><span>·</span><time datetime="2021-10-12">2021-10-12</time><span>·</span><span>Junjie Qian</span></div><h1>用 Beautiful Soup 收集泰语学习素材</h1><p class="subtitle" lang="en">A Web Crawler with Beautiful Soup</p><div class="deck"><p>从文章链接采集到正文解析与知识管理，记录 Python 学习素材爬虫的两次实现。</p><p class="en" lang="en">A Python project for collecting Thai-language study material, from link extraction to article parsing and organization.</p></div></header><div class="cover"><img alt="用 Beautiful Soup 收集泰语学习素材 · A Web Crawler with Beautiful Soup" decoding="async" fetchpriority="high" src="/post-images/editorial/crawler.svg"/><span class="cover-label">Coding</span></div><div class="read-grid"><aside class="toc"><b>PROJECT MAP / 项目目录</b><a href="#section-1">项目需求：从信息收集到学习素材</a><a href="#section-2">第一版：构建标题与链接索引</a><a href="#section-3">第二版：从索引到正文解析</a><a href="#section-4">可靠性与负责任的采集</a><a href="#section-5">从采集到管理：Excel、CSV 与 Notion</a><a href="#section-6">反思：数据的价值在于后续使用</a></aside><div class="prose technical"><div class="tech-specs"><div class="tech-spec"><b>PROJECT YEAR</b>2021</div><div class="tech-spec"><b>STACK</b>Python / Beautiful Soup</div><div class="tech-spec"><b>OUTPUT</b>HTML / CSV / Notion</div></div><div aria-label="Project workflow" class="tech-flow"><span>List pages</span><i aria-hidden="true">→</i><span>Title + URL</span><i aria-hidden="true">→</i><span>Article parser</span><i aria-hidden="true">→</i><span>Structured index</span></div><section class="technical-section"><h2 id="section-1">项目需求：从信息收集到学习素材<span class="technical-heading-en" lang="en">Project background: from information collection to learning material</span></h2><p lang="zh-CN">2021 年学习泰语时，我遇到一个常见问题：相关内容分散在网页和微信公众号里，逐篇浏览不便于复习，也很难建立自己的检索索引。我尤其关注沪江泰语的一类“每日一词”文章，希望把标题和链接整理到电脑和手机均能访问的知识库。目标不是尽可能多下载内容，而是降低查找、筛选和回顾材料的成本。</p><p class="technical-english" lang="en">In 2021, while studying Thai, useful learning resources were scattered across web articles and WeChat posts. Reading them one by one made revision inconvenient. I was particularly interested in a word-of-the-day series on Hujiang's Thai-language website and wanted to organize titles and links in a knowledge base accessible on computer and phone. The aim was not maximum downloading but reducing the cost of finding, selecting and revisiting material.</p></section><section class="technical-section"><h2 id="section-2">第一版：构建标题与链接索引<span class="technical-heading-en" lang="en">Initial implementation: a title-and-link index</span></h2><p lang="zh-CN">当时列表页的翻页参数直接出现在 URL 中，因此可以使用 Python requests 获取 HTML、Beautiful Soup 解析 DOM 树。通过 a.list-item-title 读取 title 和 href，再拼接根地址形成可访问的链接。初版遍历分页、请求间暂停一秒，将结果写入文本文件。原文记录约 7000 多篇文章结果，应理解为当时采集记录数，而不是经过独立核验的唯一文章数量。</p><p class="technical-english" lang="en">At the time, pagination parameters appeared in list-page URLs. Python requests retrieved the HTML while Beautiful Soup parsed it into a DOM tree. Selecting a.list-item-title gave access to title and href, then combining paths with the base URL produced navigable links. The script looped over pages, paused a second between requests, and wrote results to a text file. My original notes mention over 7,000 results, meaning collected records rather than independently verified unique articles.</p></section><figure><img alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" decoding="async" loading="lazy" src="/post-images/1636832806855.png"/><figcaption>历史界面／Original archived screenshot</figcaption></figure><p class="tech-article-badge">原始版本代码 / Historical implementation</p><pre><code class="language-python">import requests
+from bs4 import BeautifulSoup
+import time
+
+def get_html(address, page):`
+    strhtml = requests.get(address)
+    soup = BeautifulSoup(strhtml.text, 'html.parser')
+    for news in soup.find_all('a', {'class': 'list-item-title'}):
+        result = news.get('title') + 'https://th.hujiang.com' + news.get('href') + '\n'
+        # print(result)
+        with open("cc.txt") as file:
+            f.write(result)
+    return
+
+
+if __name__ == "__main__":
+    f = open("cc.txt", 'w')
+    for i in range(0, 2):
+        time.sleep(1)
+        link = 'https://th.hujiang.com/new/c19020/page' + str(i)
+        get_html(link, 0)
+f.close()
+</code></pre><p class="code-note">历史源码按原样保留：函数定义末尾多余反引号属留档笔误；全局文件句柄和未使用的上下文管理器均需重构。 / Archived as written: the trailing backtick is a transcription error; the global file handle and unused context manager need refactoring.</p><section class="technical-section"><h2 id="section-3">第二版：从索引到正文解析<span class="technical-heading-en" lang="en">Revised implementation: from indexing to article parsing</span></h2><p lang="zh-CN">仅有标题和链接无法根据正文中的泰语词汇或例句组织材料。我把流程拆成 get_page() 生成分页地址、get_html() 提取文章 URL、parser_url() 获取页面及 div.article-content、write_txt() 写出 HTML 文件。这种职责拆分使不同阶段更容易独立测试；它仍是过程式实现，不是已经完成的面向对象架构。</p><p class="technical-english" lang="en">Titles and links alone did not let me organize material according to vocabulary or examples within articles. I reorganized the workflow into get_page() for pagination, get_html() for article URLs, parser_url() for detail-page retrieval and div.article-content extraction, and write_txt() for HTML output. Separating these responsibilities made each stage easier to test. It remained a procedural implementation, rather than a fully object-oriented architecture.</p></section><pre><code class="language-python">import requests
 from bs4 import BeautifulSoup
 import urllib
 
@@ -62,38 +77,49 @@ def write_txt(): #写入文件
 
 if __name__ == "__main__":
     write_txt()
-</code></pre>
-<figure data-type="image" tabindex="1"><img src="/post-images/1644062447478.png" alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" loading="lazy" decoding="async"></figure>
-<h2 id="section-3">原始版本 / Initial implementation</h2>
-<p>简单分析这个网站后，发现url不是用<code>js</code>翻页的，所以用<code>for</code>循环直接一页一页过一遍即可。所以整体的思路是把每一页的title和链接直接用BS定位，然后分两条写进一个文件就可以了。<br>
-<img src="/post-images/1636832806855.png" alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" loading="lazy" decoding="async"></p>
-<pre><code class="language-python">import requests
+</code></pre><figure><img alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" decoding="async" loading="lazy" src="/post-images/1644062447478.png"/><figcaption>第二版／Revised implementation</figcaption></figure><p class="code-note">历史代码仅按标题过滤，可能引起同名记录覆盖；contents.img.extract() 仅移除第一张匹配图片，不能视为清除全部媒体。 / The historical title-based filter can overwrite duplicates, and the image extraction removes only the first matching image.</p><section class="technical-section"><h2 id="section-4">可靠性与负责任的采集<span class="technical-heading-en" lang="en">Reliability and responsible collection</span></h2><p lang="zh-CN">以现在的视角回看，我会先检查网站访问条款、robots.txt、素材授权范围和请求限制，仅在允许范围内采集，不绕过访问控制。设定超时、检查状态码、处理缺失标题或正文容器，并以有限重试和适当间隔控制请求。urljoin 比手工拼接 URL 更可靠；以标准 URL 去重并设置安全文件名可避免重复或覆盖。这里的改进是事后反思，而非旧脚本已经具备这些功能。</p><p class="technical-english" lang="en">Looking back, I would first check terms, robots.txt, content permissions and request limits, collect only where permitted, and avoid circumventing access controls. Timeouts, status checks, handling missing elements, bounded retries and appropriate intervals can improve reliability. urljoin is more robust than manual URL concatenation. Normalized URLs and filesystem-safe names reduce duplicates and overwrites. These are retrospective improvements, not capabilities claimed for the historical code.</p></section><div class="code-example"><p class="tech-article-badge">原创示意代码 / Illustrative implementation (not historical source)</p><pre data-filename="index_parser_fixture.py"><code class="language-python">from urllib.parse import urljoin, urlsplit, urlunsplit
+from dataclasses import dataclass
 from bs4 import BeautifulSoup
-import time
+import csv, io
 
-def get_html(address, page):`
-    strhtml = requests.get(address)
-    soup = BeautifulSoup(strhtml.text, 'html.parser')
-    for news in soup.find_all('a', {'class': 'list-item-title'}):
-        result = news.get('title') + 'https://th.hujiang.com' + news.get('href') + '\n'
-        # print(result)
-        with open("cc.txt") as file:
-            f.write(result)
-    return
+@dataclass(frozen=True)
+class Article:
+    title: str
+    url: str
 
+def normalize_url(base, href):
+    """Normalize a permitted link and discard its fragment."""
+    raw = urlsplit(urljoin(base, href))
+    if raw.scheme not in {"http", "https"} or not raw.netloc:
+        return None
+    if raw.username or raw.password:
+        return None
+    return urlunsplit((raw.scheme, raw.netloc.lower(),
+                       raw.path or "/", raw.query, ""))
 
-if __name__ == "__main__":
-    f = open("cc.txt", 'w')
-    for i in range(0, 2):
-        time.sleep(1)
-        link = 'https://th.hujiang.com/new/c19020/page' + str(i)
-        get_html(link, 0)
-f.close()
-</code></pre>
-<p>虽然网站缺乏反爬机制，但是适当的暂停还是更加安全。因此翻页过程中我象征性加了1秒的延时。经过一段时间，最终结果如下。<br>
-<img src="/post-images/1636831973295.png" alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" loading="lazy" decoding="async"><br>
-最终爬出来大概7000多篇文章，此时如何管理和清洗这些链接成了关键。我也想过用内容提取每一页的内容，然后输出成PDF或是其他文件。但是这样不光数据量大，浏览和整理也成问题。最好的解决方案还是合并链接到标题，然后导入到知识管理软件里一键浏览器访问。<br>
-<img src="/post-images/1636831420409.png" alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" loading="lazy" decoding="async"><br>
-Notion承受不住太大的数据量，表格100行以上就出现预加载缓慢，而且在移动端上还容易误触。经过试验，Notion更适合以CSV的形式呈现这些数据。于是在EXCEL中重新整理数据，然后在副表中用函数一点点调用想阅读的部分，然后导出CSV到Notion就可以了。在手机端也可以凑合用。</p>
+def parse_index(html, base):
+    """Pure parser: no HTTP requests, suitable for unit tests."""
+    soup = BeautifulSoup(html, "html.parser")
+    seen, result = set(), []
+    for a in soup.select("a.list-item-title[href]"):
+        title = (a.get("title") or a.get_text(" ", strip=True)).strip()
+        url = normalize_url(base, a["href"])
+        if not title or not url or url in seen:
+            continue
+        seen.add(url)
+        result.append(Article(title, url))
+    return result
 
-                </div></div><footer class="article-footer"><div class="tags"><a class="tag-pill" href="/tag/I3EfZ_YQc/">技术项目 · Coding</a></div></footer><section class="related"><div class="section-head"><h2>相关文章 / Related work</h2></div><div class="cards"><article class="card" data-group="technology"><a class="cover" href="/post/udacity-course-localization/" tabindex="-1" aria-hidden="true"><img src="/post-images/editorial/localization.svg" alt="Udacity 前端课程中文本地化 · Udacity Course Localization" loading="lazy" decoding="async"><span class="cover-label">Coding</span></a><div class="card-body"><div class="meta"><span class="category">技术项目</span><span>·</span><time datetime="2026-06-01">2026-06-01</time></div><h3><a href="/post/udacity-course-localization/">Udacity 前端课程中文本地化</a></h3><p class="en-title" lang="en">Udacity Course Localization</p><p class="summary">回顾 2017 年参与前端开发课程的中文本地化工作，以及技术翻译如何服务学习体验。</p><p class="summary en" lang="en">A 2017 web-development localization project and reflections on language as part of the learner experience.</p></div></article></div></section></article></main><footer class="site-footer"><div class="shell"><div><strong>Wildcard Studio</strong><p>Junjie Qian · Language, media &amp; creative technology</p><p>© 2019–2026 Wildcard Studio</p></div><nav class="footer-nav" aria-label="Footer"><a href="/post/about/">关于我 / About</a><a href="/archives/">全部文章 / Archive</a><a href="/movies/">观影 / Movies</a><a href="/books/">阅读 / Books</a><a href="mailto:kaliludan@gmail.com">联系 / Contact</a></nav></div></footer></body></html>
+fixture = """
+&lt;a class="list-item-title" href="/thai/one"&gt;Word one&lt;/a&gt;
+&lt;a class="list-item-title" href="/thai/one#note"&gt;Duplicate&lt;/a&gt;
+&lt;a class="list-item-title" href="/thai/two"&gt;Word two&lt;/a&gt;
+&lt;a class="list-item-title" href="javascript:void(0)"&gt;Ignore&lt;/a&gt;
+"""
+rows = parse_index(fixture, "https://example.org/")
+assert len(rows) == 2
+output = io.StringIO()
+writer = csv.writer(output)
+writer.writerow(["title", "url"])
+writer.writerows((item.title, item.url) for item in rows)
+print(output.getvalue())</code></pre></div><p class="code-note">示例只解析内置测试 HTML，不联网，不抓取真实网页。 / The independent parser test runs against an embedded HTML fixture without network access.</p><section class="technical-section"><h2 id="section-5">从采集到管理：Excel、CSV 与 Notion<span class="technical-heading-en" lang="en">From collection to management: Excel, CSV and Notion</span></h2><p lang="zh-CN">原项目真正的困难出现在收集完成之后。保存大量网页或 PDF 可能带来储存、浏览和更新负担；我的 Notion 使用环境在表格超过约百行时曾出现预加载与手机操作不够顺手的情况，但这并非 Notion 当前的普遍性能限制。于是我将索引在 Excel 中整理，通过副表函数选择学习批次，再导出 CSV 导入 Notion，使学习范围可以选择和轮换。</p><p class="technical-english" lang="en">The more significant difficulty came after collection. Large HTML or PDF archives can create storage, browsing and maintenance costs. In my Notion setup at the time, tables of around a hundred rows felt slow to preload and awkward on mobile; this was not a universal or current Notion limit. I organized the index in Excel, selected study batches in a secondary worksheet, and exported those batches as CSV for Notion. This let me choose and rotate what to study.</p></section><figure><img alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" decoding="async" loading="lazy" src="/post-images/1636831973295.png"/><figcaption>历史采集结果／Archived collection output</figcaption></figure><figure><img alt="用 Beautiful Soup 收集泰语学习素材 · 原文配图" decoding="async" loading="lazy" src="/post-images/1636831420409.png"/><figcaption>历史工作流／Archived spreadsheet workflow</figcaption></figure><section class="technical-section"><h2 id="section-6">反思：数据的价值在于后续使用<span class="technical-heading-en" lang="en">Reflection: data matters when it is useful</span></h2><p lang="zh-CN">这个项目让我意识到，数据处理是一条从来源、结构到具体用途的链条。今天在整理主题词汇、听力材料或专业术语时，我也先区分可检索来源、需要加工的内容和真正供学生学习的成品。若应用于泰语学习，可以在授权许可的前提下加入主题、词汇、搭配和复习状态。准确性、去重、来源追溯和筛选规则，比简单的采集数量更值得关注。</p><p class="technical-english" lang="en">The project helped me see data processing as a chain connecting sources, structure and use. When preparing topic vocabulary, listening materials or technical terms today, I distinguish searchable sources, material requiring processing and finished learner resources. Applied to Thai study, the approach could add topics, vocabulary, collocations and review status where permissions allow. Accuracy, deduplication, provenance and selection criteria matter more than a simple count of collected records.</p></section></div></div><footer class="article-footer"><div class="tags"><a class="tag-pill" href="/tag/I3EfZ_YQc/">技术项目 · Coding</a></div></footer><section class="related"><div class="section-head"><h2>相关文章 / Related work</h2></div><div class="cards"><article class="card" data-group="technology"><a aria-hidden="true" class="cover" href="/post/ipa-learning-library/" tabindex="-1"><img alt="音标库：把发音练习做成一个离线工具 | IPA Lab: An Offline Pronunciation Library" decoding="async" loading="lazy" src="/post-images/editorial/technology-ipa-learning-library.svg"/><span class="cover-label">Technology / Lab</span></a><div class="card-body"><div class="meta"><span class="category">技术项目</span><span>·</span><time datetime="2026-12-28">2026-12-28</time></div><h3><a href="/post/ipa-learning-library/">音标库：把发音练习做成一个离线工具</a></h3><p class="en-title" lang="en">IPA Lab: An Offline Pronunciation Library</p><p class="summary">面向英语学习者的静态交互式音标练习系统，按需组合音频、口型示范和练习记录。</p><p class="summary en" lang="en">An offline-first pronunciation interface that combines sound examples, articulation demonstrations and practice records.</p></div></article><article class="card" data-group="technology"><a aria-hidden="true" class="cover" href="/post/ielts-listening-workbench/" tabindex="-1"><img alt="雅思听力数据工作台 | IELTS Listening Workbench" decoding="async" loading="lazy" src="/post-images/editorial/technology-ielts-listening-workbench.svg"/><span class="cover-label">Technology / Lab</span></a><div class="card-body"><div class="meta"><span class="category">技术项目</span><span>·</span><time datetime="2026-12-28">2026-12-28</time></div><h3><a href="/post/ielts-listening-workbench/">雅思听力数据工作台</a></h3><p class="en-title" lang="en">IELTS Listening Workbench</p><p class="summary">把题号、录音位置、原文、词汇和题型组织成可查询的教学资料。</p><p class="summary en" lang="en">A local-first teaching workbench for linking questions, audio positions and vocabulary analysis.</p></div></article><article class="card" data-group="technology"><a aria-hidden="true" class="cover" href="/post/thai-in-context/" tabindex="-1"><img alt="泰语语境词典 | Thai in Context" decoding="async" loading="lazy" src="/post-images/editorial/technology-thai-in-context.svg"/><span class="cover-label">Technology / Lab</span></a><div class="card-body"><div class="meta"><span class="category">技术项目</span><span>·</span><time datetime="2026-12-28">2026-12-28</time></div><h3><a href="/post/thai-in-context/">泰语语境词典</a></h3><p class="en-title" lang="en">Thai in Context</p><p class="summary">将短句、真实语境、时间码和词义查询结合在同一个本地学习流程中。</p><p class="summary en" lang="en">A context-first Thai study environment combining transcript timing, dictionary lookup and annotation.</p></div></article></div></section></article></main><footer class="site-footer"><div class="shell"><div><strong>Wildcard Studio</strong><p>Junjie Qian · Language, media &amp; creative technology</p><p>© 2019–2026 Wildcard Studio</p></div><nav aria-label="Footer" class="footer-nav"><a href="/post/about/">关于我 / About</a><a href="/archives/">全部文章 / Archive</a><a href="/movies/">观影 / Movies</a><a href="/books/">阅读 / Books</a><a href="mailto:kaliludan@gmail.com">联系 / Contact</a></nav></div></footer><script defer="" src="/media/js/editorial.js"></script></body></html>
